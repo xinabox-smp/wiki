@@ -24,7 +24,7 @@ Shift + right-click your pet to show its name. You can use any [name color](cosm
 | Dog, Cat, Parrot, Chicken | Fishing, tutorial | |
 | Mini Horse, Mini Iron Golem | Fishing | |
 | Copper Golem | Mining | Mining Luck, and bursts of Haste while you mine |
-| Lucky Axolotl | Fishing | Fishing Luck, and increases with ever Catch |
+| Lucky Axolotl | Fish Shop | Fishing Luck, and increases with every Catch |
 | Lucky Slime | Your first Vote Box | Can double blocks you gather. Levels up when you [vote](voting.md) |
 
 Some pets only come from events.
