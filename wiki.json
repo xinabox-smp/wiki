@@ -5,7 +5,7 @@
   "suggest": "https://discord.gg/wHyBsxANgS",
   "nav": [
     ["Start here", ["index", "getting-started", "membership", "rules", "faq"]],
-    ["Things to do", ["fishing", "whirlpools", "mining", "pets", "bosses", "medals"]],
+    ["Things to do", ["fishing", "whirlpools", "mining", "pets", "bosses", "badges"]],
     ["Items", ["gear", "cosmetics", "rarity"]],
     ["Economy", ["shops", "food-bank", "voting"]],
     ["Reference", ["commands", "chat", "graves"]]

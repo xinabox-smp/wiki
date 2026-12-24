@@ -1,0 +1,21 @@
+# Dedication badges
+
+**Starts January 1, 2027.** Earn a badge each year by playing. Progress starts over every January 1, and you keep your old badges.
+
+There are five skills with five tiers each. Every tier is a point, and every 5 points moves your badge up: copper, iron, gold, diamond, netherite.
+
+{{badges}}
+
+## Weekly bonus
+
+The first bit of each skill counts 3 times each week. It resets on Monday.
+
+## Good to know
+
+- **Farming:** crops must be fully grown. Breeding animals counts too.
+- **Hunting:** kills at mob farms count for much less.
+- **Exploring:** walking, swimming, boats and riding count fully. Elytra and minecarts count for a fifth.
+
+Type `/badge` to track your progress, and `/badge top` for the leaderboard.
+
+Your badge shows by your name in chat, and can also float next to you. Turn each one on or off in the menu, or with `/badge chat` and `/badge float`.

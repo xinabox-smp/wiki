@@ -33,7 +33,7 @@ def fill(name):
     kind, _, arg = name.partition(':')
     if kind in ('fishing-tiers', 'mining-tiers'):
         return table(['Tier', 'Chance'], [[tier(t['tier']), f'{t["chance"]:g}%'] for t in DATA[kind]])
-    if kind == 'medals':
+    if kind == 'badges':
         return table(['Skill', 'Copper', 'Iron', 'Gold', 'Diamond', 'Netherite', 'Weekly bonus'],
                      [[f'<strong>{esc(s["skill"])}</strong><br><small>{esc(s["unit"])}</small>'] + [f'{a:,}' for a in s['amounts']] + [f'First {s["weekly"]:,}'] for s in DATA[kind]])
     if kind == 'gear':

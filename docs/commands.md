@@ -32,8 +32,8 @@
 | `/cosmetics` | Name colors and particles |
 | `/pets` | Your pets |
 | `/wardrobe` | Saved armor sets |
-| `/badges` | Your trophies |
-| `/medals` | Your [service medal](medals.md) |
+| `/trophies` | Your trophies |
+| `/badge` | Your [dedication badge](badges.md) progress |
 | `/elixir` | Your active elixirs |
 | `/nightvision` | Night vision from your gear |
 
