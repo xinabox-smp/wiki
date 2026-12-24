@@ -1,0 +1,518 @@
+[
+ {
+  "name": "Dark Aqua",
+  "kind": "name",
+  "from": "Series 1",
+  "released": "Jan 2026",
+  "colors": [
+   "#00AAAA"
+  ]
+ },
+ {
+  "name": "Light Raspberry",
+  "kind": "name",
+  "from": "Series 1",
+  "released": "Jan 2026",
+  "colors": [
+   "#DF4065"
+  ]
+ },
+ {
+  "name": "Safety Yellow",
+  "kind": "name",
+  "from": "Series 1",
+  "released": "Jan 2026",
+  "colors": [
+   "#EED202"
+  ]
+ },
+ {
+  "name": "Neon Bloom",
+  "kind": "name",
+  "from": "Series 2",
+  "released": "Jan 2026",
+  "colors": [
+   "#F725A9"
+  ]
+ },
+ {
+  "name": "Black",
+  "kind": "name",
+  "from": "Series 1",
+  "released": "Jan 2026",
+  "colors": [
+   "#000000"
+  ]
+ },
+ {
+  "name": "Cornflower Blue",
+  "kind": "name",
+  "from": "Series 2",
+  "released": "Jan 2026",
+  "colors": [
+   "#6495ED"
+  ]
+ },
+ {
+  "name": "Lavender",
+  "kind": "name",
+  "from": "Series 2",
+  "released": "Jan 2026",
+  "colors": [
+   "#B17DDE"
+  ]
+ },
+ {
+  "name": "International Orange",
+  "kind": "name",
+  "from": "Series 3",
+  "released": "Feb 2026",
+  "colors": [
+   "#FF4F00"
+  ]
+ },
+ {
+  "name": "Cursed Energy",
+  "kind": "name",
+  "from": "Series 3",
+  "released": "Feb 2026",
+  "colors": [
+   "#38C7F2"
+  ]
+ },
+ {
+  "name": "Light Green Apple",
+  "kind": "name",
+  "from": "Series 3",
+  "released": "Feb 2026",
+  "colors": [
+   "#BAFFC2"
+  ]
+ },
+ {
+  "name": "Redstone Red",
+  "kind": "name",
+  "from": "Series 3",
+  "released": "Feb 2026",
+  "colors": [
+   "#FF0000"
+  ]
+ },
+ {
+  "name": "Light Orange",
+  "kind": "name",
+  "from": "Series 3",
+  "released": "Feb 2026",
+  "colors": [
+   "#F9AC62"
+  ]
+ },
+ {
+  "name": "Valentine Pink",
+  "kind": "name",
+  "from": "Valentine Event Special Item",
+  "released": "Feb 2026",
+  "colors": [
+   "#FF69B4"
+  ]
+ },
+ {
+  "name": "Hearts",
+  "kind": "particle",
+  "from": "Valentine Event Special Item",
+  "released": "Feb 2026",
+  "colors": []
+ },
+ {
+  "name": "Soul",
+  "kind": "particle",
+  "from": "Halloween 2026 Limited Item",
+  "released": "Oct 2026",
+  "colors": []
+ },
+ {
+  "name": "Whirlpool",
+  "kind": "particle",
+  "from": "Fishing 2026",
+  "released": "Nov 2026",
+  "colors": []
+ },
+ {
+  "name": "Snowfall",
+  "kind": "particle",
+  "from": "Christmas 2026 Gift",
+  "released": "Dec 2026",
+  "colors": []
+ },
+ {
+  "name": "Stone Sneak",
+  "kind": "particle",
+  "from": "Epic mining find",
+  "released": "Dec 2026",
+  "colors": []
+ },
+ {
+  "name": "Diamond Soles",
+  "kind": "particle",
+  "from": "Legendary mining find",
+  "released": "Dec 2026",
+  "colors": []
+ },
+ {
+  "name": "Crown of Lights",
+  "kind": "particle",
+  "from": "Chanukah 2026",
+  "released": "Dec 2026",
+  "colors": []
+ },
+ {
+  "name": "Argentina",
+  "kind": "name",
+  "from": "World Cup 2026 Limited Cosmetic",
+  "released": "July 2026",
+  "colors": [
+   "#6CACE4",
+   "#FFFFFF",
+   "#6CACE4"
+  ]
+ },
+ {
+  "name": "England",
+  "kind": "name",
+  "from": "World Cup 2026 Limited Cosmetic",
+  "released": "July 2026",
+  "colors": [
+   "#FFFFFF",
+   "#CE1124",
+   "#FFFFFF"
+  ]
+ },
+ {
+  "name": "France",
+  "kind": "name",
+  "from": "World Cup 2026 Limited Cosmetic",
+  "released": "July 2026",
+  "colors": [
+   "#000091",
+   "#FFFFFF",
+   "#E1000F"
+  ]
+ },
+ {
+  "name": "Spain",
+  "kind": "name",
+  "from": "World Cup 2026 Limited Cosmetic",
+  "released": "July 2026",
+  "colors": [
+   "#AA151B",
+   "#F1BF00",
+   "#AA151B"
+  ]
+ },
+ {
+  "name": "Light Nougat",
+  "kind": "name",
+  "from": "Series 4",
+  "released": "September 2026",
+  "colors": [
+   "#F6D7B3"
+  ]
+ },
+ {
+  "name": "Rainbow",
+  "kind": "name",
+  "from": "Birthday Party Limited Item",
+  "released": "September 2026",
+  "colors": []
+ },
+ {
+  "name": "Classic Red",
+  "kind": "name",
+  "from": "Giant Skeleton",
+  "released": "Oct 2026",
+  "colors": [
+   "#FF5555"
+  ]
+ },
+ {
+  "name": "Dark Red",
+  "kind": "name",
+  "from": "Giant Skeleton",
+  "released": "Oct 2026",
+  "colors": [
+   "#2A0000"
+  ]
+ },
+ {
+  "name": "Witch Robe",
+  "kind": "name",
+  "from": "Halloween 2026",
+  "released": "",
+  "colors": [
+   "#3E25BA"
+  ]
+ },
+ {
+  "name": "Burnt Pumpkin",
+  "kind": "name",
+  "from": "Halloween 2026",
+  "released": "",
+  "colors": [
+   "#823207"
+  ]
+ },
+ {
+  "name": "Jack o' Lantern",
+  "kind": "name",
+  "from": "Halloween 2026",
+  "released": "",
+  "colors": [
+   "#000000",
+   "#fc791c"
+  ]
+ },
+ {
+  "name": "Zombie",
+  "kind": "name",
+  "from": "Halloween 2026",
+  "released": "",
+  "colors": [
+   "#643cde",
+   "#69a130"
+  ]
+ },
+ {
+  "name": "Olive Green",
+  "kind": "name",
+  "from": "Fall 2026",
+  "released": "",
+  "colors": [
+   "#8A8F4A"
+  ]
+ },
+ {
+  "name": "Stormy Sky",
+  "kind": "name",
+  "from": "Fall 2026",
+  "released": "",
+  "colors": [
+   "#8a979e"
+  ]
+ },
+ {
+  "name": "Autumn Spectrum",
+  "kind": "name",
+  "from": "Fall 2026",
+  "released": "",
+  "colors": [
+   "#A3A85A",
+   "#8A8F4A",
+   "#E3B04B",
+   "#D9822B",
+   "#C4632F",
+   "#B5452F",
+   "#7A4A2E"
+  ]
+ },
+ {
+  "name": "Timber",
+  "kind": "name",
+  "from": "Fall 2026",
+  "released": "",
+  "colors": [
+   "#5C4033"
+  ]
+ },
+ {
+  "name": "Changing Leaves",
+  "kind": "name",
+  "from": "Fall 2026",
+  "released": "",
+  "colors": [
+   "#a80808",
+   "#e06112",
+   "#e0ad12"
+  ]
+ },
+ {
+  "name": "Underwater",
+  "kind": "name",
+  "from": "Fishing 2026",
+  "released": "",
+  "colors": [
+   "#22ab70",
+   "#2751a1",
+   "#102852"
+  ]
+ },
+ {
+  "name": "Coral",
+  "kind": "name",
+  "from": "Fishing 2026",
+  "released": "",
+  "colors": [
+   "#f6c9c9",
+   "#f2abf6",
+   "#d291df",
+   "#96cbdf",
+   "#5527ea"
+  ]
+ },
+ {
+  "name": "Seaweed",
+  "kind": "name",
+  "from": "Fishing 2026",
+  "released": "",
+  "colors": [
+   "#485E27",
+   "#415222",
+   "#5A662E",
+   "#485E27",
+   "#54602B",
+   "#5F712B",
+   "#617D26",
+   "#485E27"
+  ]
+ },
+ {
+  "name": "Clownfish",
+  "kind": "name",
+  "from": "Fishing 2026",
+  "released": "",
+  "colors": [
+   "#E56D05",
+   "#E56D05",
+   "#FFFFFF"
+  ]
+ },
+ {
+  "name": "Ink Sac",
+  "kind": "name",
+  "from": "Fishing 2026",
+  "released": "",
+  "colors": [
+   "#223B4D",
+   "#385265",
+   "#122737",
+   "#223B4D",
+   "#122737",
+   "#223B4D",
+   "#385265",
+   "#122737"
+  ]
+ },
+ {
+  "name": "Fade",
+  "kind": "name",
+  "from": "Thanksgiving 2026",
+  "released": "Nov 2026",
+  "colors": []
+ },
+ {
+  "name": "Denim",
+  "kind": "name",
+  "from": "Community Series 4",
+  "released": "",
+  "colors": [
+   "#00618B"
+  ]
+ },
+ {
+  "name": "Ultraviolet",
+  "kind": "name",
+  "from": "Community Series 4",
+  "released": "",
+  "colors": [
+   "#C800FF"
+  ]
+ },
+ {
+  "name": "Midnight",
+  "kind": "name",
+  "from": "Community Series 4",
+  "released": "",
+  "colors": [
+   "#183278"
+  ]
+ },
+ {
+  "name": "Ore",
+  "kind": "name",
+  "from": "Mining name color",
+  "released": "",
+  "colors": []
+ },
+ {
+  "name": "Stone",
+  "kind": "name",
+  "from": "Mining name color",
+  "released": "",
+  "colors": []
+ },
+ {
+  "name": "Spruce",
+  "kind": "name",
+  "from": "Winter 2026",
+  "released": "",
+  "colors": [
+   "#24614d"
+  ]
+ },
+ {
+  "name": "Candy Cane",
+  "kind": "name",
+  "from": "Winter 2026",
+  "released": "",
+  "colors": [
+   "#FFFFFF",
+   "#FF0000"
+  ]
+ },
+ {
+  "name": "Snowflake",
+  "kind": "name",
+  "from": "Christmas 2026 Advent Calendar",
+  "released": "Dec 2026",
+  "colors": [
+   "#BFE6FF",
+   "#FFFFFF",
+   "#BFE6FF"
+  ]
+ },
+ {
+  "name": "Festival of Lights",
+  "kind": "name",
+  "from": "Chanukah 2026",
+  "released": "Dec 2026",
+  "colors": [
+   "#1E5BFF",
+   "#FFFFFF"
+  ]
+ },
+ {
+  "name": "Amethyst",
+  "kind": "name",
+  "from": "Mythic mining find",
+  "released": "Dec 2026",
+  "colors": [
+   "#9B6FD6",
+   "#FFFFFF",
+   "#F3DBFF",
+   "#FFCBFF"
+  ]
+ },
+ {
+  "name": "Sky",
+  "kind": "name",
+  "from": "Voting Reward",
+  "released": "",
+  "colors": []
+ },
+ {
+  "name": "Aurora",
+  "kind": "name",
+  "from": "Voting Reward",
+  "released": "",
+  "colors": []
+ }
+]

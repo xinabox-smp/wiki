@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>%TITLE%</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header>
+  <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <a class="brand" href="index.html">%NAME%</a>
+  <div class="search">
+    <input id="q" type="search" placeholder="Search the wiki" aria-label="Search the wiki" autocomplete="off">
+    <div id="results" hidden></div>
+  </div>
+</header>
+<div class="layout">
+  <nav id="nav" aria-label="Pages">%NAV%</nav>
+  <main id="main">
+    <article>%BODY%</article>
+    <footer>%EDIT%<a href="%SUGGEST%">Suggest a change on Discord</a></footer>
+  </main>
+  <aside>%TOC%</aside>
+</div>
+<script src="search-index.js"></script>
+<script src="wiki.js"></script>
+</body>
+</html>

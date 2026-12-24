@@ -1,0 +1,62 @@
+[
+ {
+  "skill": "Mining",
+  "unit": "blocks",
+  "amounts": [
+   15000,
+   45000,
+   90000,
+   180000,
+   360000
+  ],
+  "weekly": 600
+ },
+ {
+  "skill": "Fishing",
+  "unit": "catches",
+  "amounts": [
+   500,
+   1500,
+   3000,
+   6000,
+   12000
+  ],
+  "weekly": 20
+ },
+ {
+  "skill": "Farming",
+  "unit": "crops",
+  "amounts": [
+   7500,
+   22500,
+   45000,
+   90000,
+   180000
+  ],
+  "weekly": 300
+ },
+ {
+  "skill": "Hunting",
+  "unit": "mobs",
+  "amounts": [
+   1500,
+   4500,
+   9000,
+   18000,
+   36000
+  ],
+  "weekly": 60
+ },
+ {
+  "skill": "Exploring",
+  "unit": "km",
+  "amounts": [
+   75,
+   225,
+   450,
+   900,
+   1800
+  ],
+  "weekly": 3
+ }
+]

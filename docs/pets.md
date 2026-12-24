@@ -1,0 +1,37 @@
+# Pets
+
+Pets follow you around. Type `/pets` to see yours. You can have 3 out at once.
+
+## In the /pets menu
+
+| Click | Does |
+|---|---|
+| Left click | Calls it out or puts it away |
+| Right click | Brings it to you |
+| Shift + left click | Turns it into a voucher you can trade or sell |
+| Shift + right click twice | Releases it **for good** |
+
+Right-click a pet with an empty hand to make it stay or follow. If a pet dies, you can call it out again after 10 minutes.
+
+## Names
+
+Shift + right-click your pet to show its name. You can use any [name color](cosmetics.md) you own.
+
+## Kinds of pets
+
+| Pet | From | Special |
+|---|---|---|
+| Dog, Cat, Parrot, Chicken | Fishing, tutorial | |
+| Mini Horse, Mini Iron Golem | Fishing | |
+| Copper Golem | Mining | Mining Luck, and bursts of Haste while you mine |
+| Lucky Slime | Your first Vote Box | Can double blocks you gather. Levels up when you [vote](voting.md) |
+
+Some pets only come from events.
+
+## Copper Golem
+
+It gains levels as you mine, up to level 40. Its luck drops as it turns green, so keep it shiny with copper, an axe or honeycomb. Honeycomb protects it for 24 hours.
+
+## Lucky pets
+
+Some pets give Fishing Luck while they're near you. They get luckier as you fish and when you feed them a fish each day. Fish also heal them.

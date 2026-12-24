@@ -1,0 +1,259 @@
+{
+ "mining": [
+  {
+   "name": "Alvi's Hard Hat",
+   "rarity": "Legendary",
+   "stats": [
+    "+0.2 to +0.5 Mining Luck",
+    "+1 to +5% Mining Speed",
+    "Night Vision"
+   ]
+  },
+  {
+   "name": "Alvi's Union-Issue High-Vis Vest",
+   "rarity": "Legendary",
+   "stats": [
+    "+0.1 to +0.2 Mining Luck",
+    "+1 to +3.5 blocks Reach"
+   ]
+  },
+  {
+   "name": "Carhartt FR Jeans",
+   "rarity": "Legendary",
+   "stats": [
+    "+0.15 to +0.2 Mining Luck",
+    "-5 to -1% Mining Speed",
+    "Never catches fire"
+   ]
+  },
+  {
+   "name": "Jmo's Steel Toed Boots",
+   "rarity": "Legendary",
+   "stats": [
+    "+0.1 to +0.25 Mining Luck",
+    "-8 to -2% Walk Speed",
+    "-20% damage taken"
+   ]
+  },
+  {
+   "name": "Jmo's Faded Cap",
+   "rarity": "Epic",
+   "stats": [
+    "+0.05 to +0.15 Mining Luck",
+    "+5 to +10% Mining Speed"
+   ]
+  },
+  {
+   "name": "Eli's USDGC Polo",
+   "rarity": "Epic",
+   "stats": [
+    "+0.05 to +0.15 Mining Luck",
+    "+1 to +5% Mining Speed"
+   ]
+  },
+  {
+   "name": "Nicky's Patched Jeans",
+   "rarity": "Epic",
+   "stats": [
+    "+0.05 to +0.15 Mining Luck",
+    "-1 Heart",
+    "+5 to +15% Walk Speed"
+   ]
+  },
+  {
+   "name": "Quinn's Birkenstock Amsterdams",
+   "rarity": "Epic",
+   "stats": [
+    "+0.05 to +0.15 Mining Luck",
+    "-10% Size",
+    "Higher jump",
+    "-50% Fall Damage"
+   ]
+  }
+ ],
+ "fishing": [
+  {
+   "name": "Trampled Bass Pro Shops Hat",
+   "rarity": "Legendary",
+   "stats": [
+    "+0.25 Fishing Luck"
+   ]
+  },
+  {
+   "name": "Thrashed Carhartt Hoodie",
+   "rarity": "Legendary",
+   "stats": [
+    "+0.25 Fishing Luck"
+   ]
+  },
+  {
+   "name": "1998 Walmart Waders",
+   "rarity": "Legendary",
+   "stats": [
+    "+0.25 Fishing Luck"
+   ]
+  },
+  {
+   "name": "KingBarricuda's Rod",
+   "rarity": "Legendary",
+   "stats": [
+    "Lure IV"
+   ]
+  },
+  {
+   "name": "Daaluu's Rod",
+   "rarity": "Legendary",
+   "stats": [
+    "Luck of the Sea IV"
+   ]
+  },
+  {
+   "name": "Katie's Rod",
+   "rarity": "Legendary",
+   "stats": [
+    "Lure IV",
+    "Luck of the Sea IV"
+   ]
+  },
+  {
+   "name": "Jmo's Rod",
+   "rarity": "Legendary",
+   "stats": [
+    "Lure V",
+    "Luck of the Sea V"
+   ]
+  },
+  {
+   "name": "Jmo's Hairnet",
+   "rarity": "Epic",
+   "stats": [
+    "+0.15 Fishing Luck"
+   ]
+  },
+  {
+   "name": "Gappo's Chilling Hoodie",
+   "rarity": "Epic",
+   "stats": [
+    "+0.15 Fishing Luck"
+   ]
+  },
+  {
+   "name": "Finn's Gray Sweatpants",
+   "rarity": "Epic",
+   "stats": [
+    "+0.15 Fishing Luck"
+   ]
+  },
+  {
+   "name": "Nicky's old chewed up shoes",
+   "rarity": "Epic",
+   "stats": [
+    "+0.15 Fishing Luck"
+   ]
+  },
+  {
+   "name": "Cutco Shears",
+   "rarity": "Epic",
+   "stats": [
+    "Unbreaking X"
+   ]
+  },
+  {
+   "name": "Old Fishing Boots",
+   "rarity": "Rare",
+   "stats": [
+    "+0.1 Fishing Luck"
+   ]
+  }
+ ],
+ "votes": [
+  {
+   "name": "Black and White Helmet",
+   "rarity": "Legendary",
+   "stats": [
+    "+10% Knockback Resistance",
+    "+0.75 to +2.25 Fishing Luck",
+    "+0.1 to +0.65 Mining Luck",
+    "Regeneration Aura"
+   ]
+  },
+  {
+   "name": "Dr. Tab's Lab Coat",
+   "rarity": "Legendary",
+   "stats": [
+    "+10% Knockback Resistance",
+    "+0.2 to +0.6 Fishing Luck",
+    "+0.15 to +0.3 Mining Luck",
+    "-5 to +5% Walk Speed"
+   ]
+  },
+  {
+   "name": "'90s Silvertab Baggy Carpenter Corduroys",
+   "rarity": "Legendary",
+   "stats": [
+    "+0.12 to +0.39 Fishing Luck",
+    "+0.1 to +0.3 Mining Luck",
+    "+5 to +10% Walk Speed"
+   ]
+  },
+  {
+   "name": "Chacos",
+   "rarity": "Legendary",
+   "stats": [
+    "+0.2 to +0.6 Fishing Luck",
+    "+0.05 to +0.3 Mining Luck",
+    "+0.5 blocks Step Height"
+   ]
+  },
+  {
+   "name": "Voter Rod",
+   "rarity": "Legendary",
+   "stats": [
+    "Luck of the Sea IV",
+    "Lure IV",
+    "Unbreaking III",
+    "Mending I"
+   ]
+  },
+  {
+   "name": "Voter Helmet",
+   "rarity": "Epic",
+   "stats": [
+    "+0.1 to +0.2 Fishing Luck",
+    "+0.1 to +0.2 Mining Luck"
+   ]
+  },
+  {
+   "name": "Voter Chestplate",
+   "rarity": "Epic",
+   "stats": [
+    "+0.1 to +0.2 Fishing Luck",
+    "+0.1 to +0.2 Mining Luck"
+   ]
+  },
+  {
+   "name": "Voter Leggings",
+   "rarity": "Epic",
+   "stats": [
+    "+0.1 to +0.2 Fishing Luck",
+    "+0.1 to +0.2 Mining Luck"
+   ]
+  },
+  {
+   "name": "Voter Boots",
+   "rarity": "Epic",
+   "stats": [
+    "+0.1 to +0.2 Fishing Luck",
+    "+0.1 to +0.2 Mining Luck"
+   ]
+  },
+  {
+   "name": "Voter Pickaxe",
+   "rarity": "Epic",
+   "stats": [
+    "Efficiency V",
+    "Unbreaking IV"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+[
+ {
+  "tier": "Junk",
+  "chance": 10.0
+ },
+ {
+  "tier": "Common",
+  "chance": 65.1
+ },
+ {
+  "tier": "Uncommon",
+  "chance": 19.0
+ },
+ {
+  "tier": "Rare",
+  "chance": 5.0
+ },
+ {
+  "tier": "Epic",
+  "chance": 0.75
+ },
+ {
+  "tier": "Legendary",
+  "chance": 0.1
+ }
+]
