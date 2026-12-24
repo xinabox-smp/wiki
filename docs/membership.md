@@ -7,7 +7,7 @@ Everyone starts as a **visitor**. Members have full access.
 | Play, explore and chat | Yes | Yes |
 | Build away from spawn | Yes | Yes |
 | Build at spawn | No | Yes |
-| Use other players' unlocked chests and builds | No | Yes |
+| Use other players' chests and builds | No | Yes |
 | Place TNT, pistons, end crystals and respawn anchors | No | See below |
 
 ## How to apply

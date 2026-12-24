@@ -19,7 +19,6 @@
 |---|---|
 | `/shop <item>` | Search player shops |
 | `/shoplog` | Sales from your shops |
-| `/chest lock` | Locks the chest you're looking at |
 | `/dia`, `/diatop` | Diamond counts |
 | `/food` | Food from the food bank |
 | `/foodbank donate` | Give food |

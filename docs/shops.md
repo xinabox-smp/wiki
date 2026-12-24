@@ -26,7 +26,3 @@ To buy, walk up to the shopkeeper and right-click.
 ## Diamond leaderboard
 
 `/dia` counts your diamonds, and `/diatop` shows who has the most.
-
-## Locking chests
-
-Look at your chest and type `/chest lock`. Only you and trusted players can open it. `/chest unlock` lets anyone use it, and `/chest info` shows who owns it.
