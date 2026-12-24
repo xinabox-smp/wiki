@@ -24,6 +24,7 @@ Shift + right-click your pet to show its name. You can use any [name color](cosm
 | Dog, Cat, Parrot, Chicken | Fishing, tutorial | |
 | Mini Horse, Mini Iron Golem | Fishing | |
 | Copper Golem | Mining | Mining Luck, and bursts of Haste while you mine |
+| Lucky Axolotl | Fishing | Fishing Luck, and increases with ever Catch |
 | Lucky Slime | Your first Vote Box | Can double blocks you gather. Levels up when you [vote](voting.md) |
 
 Some pets only come from events.
@@ -32,6 +33,6 @@ Some pets only come from events.
 
 It gains levels as you mine, up to level 40. Its luck drops as it turns green, so keep it shiny with copper, an axe or honeycomb. Honeycomb protects it for 24 hours.
 
-## Lucky pets
+## Lucky Axolotl
 
-Some pets give Fishing Luck while they're near you. They get luckier as you fish and when you feed them a fish each day. Fish also heal them.
+The Axolotl gives Fishing Luck while it's near you. They get luckier as you fish and when you feed them a fish each day. Fish also heal them.
