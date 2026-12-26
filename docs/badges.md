@@ -14,7 +14,8 @@ The first bit of each skill counts 3 times each week. It resets on Monday.
 
 - **Farming:** crops must be fully grown. Breeding animals counts too.
 - **Hunting:** kills at mob farms count for much less.
-- **Exploring:** walking, swimming, boats and riding count fully. Elytra and minecarts count for a fifth.
+- **Exploring:** walking, swimming, riding and boats on water count fully. Elytra, minecarts and ice boats count for a fifth.
+- **New biomes:** the first time you enter each biome in a year gives you a bonus 2 km for Exploring. `/badge` shows how many you've found.
 
 Type `/badge` to track your progress, and `/badge top` for the leaderboard.
 
