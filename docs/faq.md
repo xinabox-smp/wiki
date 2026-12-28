@@ -32,10 +32,6 @@ Sleeping skips the night but not the weather. Rain also makes [fishing](fishing.
 
 No. Creeper explosions hurt players, but never blocks or items.
 
-## Do leaves fall on their own?
-
-Yes, quickly. Leaves you place yourself stay.
-
 ## Can I play on Bedrock?
 
 No, the server is Java Edition only.
