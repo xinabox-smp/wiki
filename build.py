@@ -1,5 +1,6 @@
 """Builds the wiki into site/. Needs only Python, nothing to install.   python build.py"""
 import html, json, re, shutil, sys
+from datetime import date
 from pathlib import Path
 ROOT = Path(__file__).parent
 CONF = json.loads((ROOT / 'wiki.json').read_text(encoding='utf8'))
@@ -47,8 +48,19 @@ def fill(name):
         return table(['Name', 'From', 'Released'], [[dot(c) + esc(c['name']), esc(c['from']), esc(c['released'])] for c in DATA[kind] if c['kind'] == arg], 'cosmetics')
     raise KeyError(name)
 
+# ---------- events: {{event:first day:last day}} or {{event:first day:last day:text to show instead}} under a ### heading ----------
+def days(a, b):
+    f = lambda d, y=True: f'{d:%b} {d.day}' + (f', {d.year}' if y else '')
+    if a == b: return f(a)
+    if a.year != b.year: return f'{f(a)} \u2013 {f(b)}'
+    return f'{f(a, False)}\u2013{b.day}, {b.year}' if a.month == b.month else f'{f(a, False)} \u2013 {f(b)}'
+def event_attrs(e): return f'data-from="{e["from"]}" data-until="{e["until"]}"'
+def event_list(events):
+    return '<ol class="events">' + ''.join(f'<li {event_attrs(e)}><span class="when">{esc(e["when"])}</span><a href="#{e["id"]}">{esc(e["name"])}</a></li>' for e in events) + '</ol>'
+
 # ---------- a whole page ----------
 def render(md):
+    events = []
     out, heads, lines, i = [], [], md.replace('\r', '').split('\n'), 0
     special = re.compile(r'(#{1,3} |[-*] |\d+\. |\||```|> |\{\{)')
     while i < len(lines):
@@ -62,6 +74,14 @@ def render(md):
             n, s = len(m[1]), slug(m[2])
             if n > 1: heads.append((n, s, m[2]))
             out.append(f'<h{n} id="{s}">{inline(m[2])}</h{n}>'); i += 1
+        elif m := re.fullmatch(r'\{\{event:([\d-]+):([\d-]+)(?::([^}]+))?\}\}\s*', l):
+            i += 1
+            try: a, b = date.fromisoformat(m[1]), date.fromisoformat(m[2])
+            except ValueError: problems.append(f'odd event date: {l}'); continue
+            if a > b or not heads or heads[-1][0] != 3: problems.append(f'event ends before it starts, or has no ### heading: {l}'); continue
+            events.append({'from': a, 'until': b, 'when': m[3] or days(a, b), 'name': heads[-1][2], 'id': heads[-1][1]})
+            out.append(f'<p class="event" {event_attrs(events[-1])}><span class="when">{esc(events[-1]["when"])}</span></p>')
+        elif l.strip() in ('{{events-now}}', '{{events-list}}'): out.append('\0' + l.strip()); i += 1
         elif m := re.fullmatch(r'\{\{([a-z:-]+)\}\}\s*', l): out.append(fill(m[1])); i += 1
         elif l.startswith('|'):
             rows = []
@@ -81,6 +101,9 @@ def render(md):
             p = [l]; i += 1
             while i < len(lines) and lines[i].strip() and not special.match(lines[i]): p.append(lines[i]); i += 1
             out.append(f'<p>{inline(" ".join(p))}</p>')
+    # wiki.js fills this in from the dates, so it's right on the day someone reads it
+    now = '<div id="events-now"><p>See the dates in the timeline below.</p></div>'
+    out = [now if o == '\0{{events-now}}' else event_list(events) if o == '\0{{events-list}}' else o for o in out]
     return '\n'.join(out), heads
 
 def main():

@@ -55,3 +55,14 @@ Loot is shared by rolls. Everyone who helps can get some, and dealing damage or 
 | `/boss drops <boss>` | What it can drop |
 | `/boss top` | Leaderboard |
 | `/boss stats` | Your stats |
+
+## History
+
+| Date | Change |
+|---|---|
+| Oct 11, 2026 | Boss altar added, with the Giant Skeleton. |
+| Oct 17, 2026 | The Great Pumpkin added for Halloween. |
+| Nov 12, 2026 | The Kraken added. |
+| Nov 19, 2026 | Frostmaw and the Iron Colossus added. |
+| Nov 20, 2026 | The Thanksgiving Turkey event. |
+| Nov 26, 2026 | The Ancient Nautilus added. |

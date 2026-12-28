@@ -24,3 +24,10 @@ Your badge shows when someone hovers over your name in chat, and can also float 
 ## Trophies
 
 You can show a trophy, like the Christmas 2026 trophy, instead of your badge. Click it in `/trophies` to show it, and click it again to go back to your badge. Only one shows at a time.
+
+## History
+
+| Date | Change |
+|---|---|
+| Dec 6, 2026 | Trophies added. |
+| Jan 1, 2027 | The first year of dedication badges begins. |

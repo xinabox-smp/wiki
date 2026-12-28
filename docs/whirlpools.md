@@ -33,3 +33,9 @@ Whirlpool loot includes prismarine, sponges, tridents, Ancient Shells, Hearts of
 After 3 minutes, throw a **Nautilus Key** into the whirlpool. Each whirlpool can summon it once, and the key is used up.
 
 Keys are a legendary fishing catch. Whirlpools also give them as epic and legendary catches.
+
+## History
+
+| Date | Change |
+|---|---|
+| Nov 26, 2026 | Whirlpools, Nautilus Keys and the Ancient Nautilus are added. |

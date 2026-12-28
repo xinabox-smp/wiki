@@ -24,3 +24,34 @@ q.onkeydown = e => {
 };
 box.onclick = () => { box.hidden = true; };
 document.addEventListener('click', e => { if (!e.target.closest('.search')) box.hidden = true; });
+
+// Events page: what's on, coming up or over, going by today's date on the server (Eastern time)
+const now = $('events-now');
+if (now) {
+  const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+  const day = d => new Date(d + 'T12:00:00Z'), left = d => Math.round((day(d) - day(today)) / 864e5);
+  const show = d => day(d).toLocaleDateString('en-US', { month: 'long', day: 'numeric', timeZone: 'UTC' });
+  const state = e => e.dataset.until < today ? 'over' : e.dataset.from > today ? 'soon' : 'on';
+  for (const e of document.querySelectorAll('.event, .events li')) {
+    const s = state(e);
+    if (s === 'over') continue;
+    const b = document.createElement('span');
+    b.className = 'state ' + s; b.textContent = s === 'on' ? 'On now' : 'Coming up';
+    e.append(b);
+  }
+  const all = [...document.querySelectorAll('.events li')], on = all.filter(e => state(e) === 'on'), soon = all.filter(e => state(e) === 'soon').reverse();
+  const list = (items, text) => {
+    const ul = document.createElement('ul');
+    for (const e of items) {
+      const li = document.createElement('li'), a = document.createElement('a'), from = e.querySelector('a');
+      a.href = from.getAttribute('href'); a.textContent = from.textContent;
+      li.append(a, text(e)); ul.append(li);
+    }
+    return ul;
+  };
+  const title = t => { const p = document.createElement('p'), b = document.createElement('strong'); b.textContent = t; p.append(b); return p; };
+  const last = e => left(e.dataset.until) === 0 ? ': today is the last day' : ': until ' + show(e.dataset.until);
+  now.replaceChildren(on.length ? title('On now') : document.createElement('p'));
+  if (on.length) now.append(list(on, last)); else now.firstChild.textContent = 'No events are running today.';
+  if (soon.length) now.append(title('Coming up'), list(soon, e => ': starts ' + (left(e.dataset.from) === 1 ? 'tomorrow' : show(e.dataset.from))));
+}

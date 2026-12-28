@@ -36,3 +36,14 @@ It gains levels as you mine, up to level 40. Its luck drops as it turns green, s
 ## Lucky Axolotl
 
 The Axolotl gives Fishing Luck while it's near you. They get luckier as you fish and when you feed them a fish each day. Fish also heal them.
+
+## History
+
+| Date | Change |
+|---|---|
+| Nov 12, 2026 | Pets and `/pets` are added. |
+| Nov 26, 2026 | Lucky Axolotl added. |
+| Nov 28, 2026 | Pets can show their names, in any name color you own. |
+| Dec 2, 2026 | Copper Golem added, with levels. |
+| Dec 16, 2026 | Lucky Slime added. |
+| Dec 20, 2026 | Pets can be arranged in `/pets` and used in [trade-ups](gear.md#trading-up). |

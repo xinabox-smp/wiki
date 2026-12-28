@@ -32,3 +32,13 @@ You can mix items from fishing, mining and voting. Each item is a ticket for the
 ## Wardrobe
 
 `/wardrobe` saves up to 5 armor sets. Click the wool under a set to put it on. The armor itself stays in your inventory, ender chest or shulker boxes.
+
+## History
+
+| Date | Change |
+|---|---|
+| Nov 10, 2026 | The first fishing gear can be caught. |
+| Dec 2, 2026 | Mining gear, rerolls and the wardrobe are added. |
+| Dec 12, 2026 | The wardrobe remembers sets instead of storing them, so your armor stays with you. |
+| Dec 16, 2026 | Voting gear added. |
+| Dec 20, 2026 | Trading up added. |

@@ -8,3 +8,10 @@ When you die, your items and XP go into a grave where you died.
 - If you fall into the void, the grave appears at the bottom of the world.
 
 Type `/graves` to see where yours are.
+
+## History
+
+| Date | Change |
+|---|---|
+| Sep 18, 2025 | Graves are added, using the Vanilla Tweaks data pack. |
+| Dec 9, 2026 | Our own graves replace the data pack. |

@@ -13,3 +13,10 @@ Place a Vote Box to open it. `/vote box` shows what's inside and the chances.
 | `/vote` | Sites and your streak |
 | `/vote top` | Top voters |
 | `/vote box` | Vote Box chances |
+
+## History
+
+| Date | Change |
+|---|---|
+| Dec 12, 2026 | Voting rewards, streaks and vote parties are added. |
+| Dec 16, 2026 | Vote Boxes, voting gear and the Lucky Slime are added. |

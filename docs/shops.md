@@ -26,3 +26,14 @@ To buy, walk up to the shopkeeper and right-click.
 ## Diamond leaderboard
 
 `/dia` counts your diamonds, and `/diatop` shows who has the most.
+
+## History
+
+| Date | Change |
+|---|---|
+| Oct 19, 2025 | Player shopkeepers are added. |
+| Sep 28, 2026 | `/dia` and the diamond leaderboard are added. |
+| Oct 11, 2026 | `/shop` search is added. |
+| Oct 24, 2026 | `/shoplog` is added. |
+| Nov 26, 2026 | The fish shop opens. |
+| Dec 2, 2026 | The gear NPC opens. |

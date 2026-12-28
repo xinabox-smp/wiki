@@ -32,3 +32,13 @@ Mining Luck makes better tiers more likely. It comes from [mining gear](gear.md)
 | `/mining chances` | Your odds |
 | `/mining top` | Leaderboard |
 | `/nightvision` | Turns night vision from your gear on or off |
+
+## History
+
+| Date | Change |
+|---|---|
+| Nov 25, 2026 | Mining finds are added. |
+| Nov 28, 2026 | Finds are saved and opened at the mining NPC. |
+| Nov 30, 2026 | Mining Luck becomes separate from Fishing Luck, and the hourly limits are removed. |
+| Dec 2, 2026 | Mining gear and the Copper Golem pet are added. Netherrack finds far fewer boxes. |
+| Dec 12, 2026 | `/nightvision` is added. |

@@ -15,3 +15,11 @@ Type `/foodbank donate`, put food or shulker boxes of food in, and close it. Shu
 - Not accepted: rotten flesh, spider eyes, poisonous potatoes and pufferfish.
 
 `/fish autodonate` sends the cod and salmon you catch straight to the food bank. `/foodbank top` shows the top donors.
+
+## History
+
+| Date | Change |
+|---|---|
+| Oct 2, 2026 | Food bank opens, with rewards for donations. |
+| Nov 10, 2026 | `/foodbank donate` is added. |
+| Nov 12, 2026 | `/fish autodonate` is added. |

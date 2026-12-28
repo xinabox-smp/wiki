@@ -40,3 +40,13 @@ Ancient Shells are the money at the **fish shop**. It has new stock every day at
 | `/plain` | Takes the tier line off finds so they stack |
 
 You can only fish on one of your accounts at a time.
+
+## History
+
+| Date | Change |
+|---|---|
+| Nov 10, 2026 | Custom fishing begins, with loot tiers and Ancient Shells. |
+| Nov 12, 2026 | Fishing together gives bonus luck, the Kraken can appear, and `/fish autodonate` is added. |
+| Nov 26, 2026 | Whirlpools, Lucky Axolotls, the fish shop and Autobundle are added. |
+| Nov 28, 2026 | New finds no longer have a tier line, so they stack. `/plain` removes it from old ones. |
+| Dec 16, 2026 | Autoshulker is added. |

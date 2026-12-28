@@ -1,6 +1,6 @@
 # Server history
 
-xinabox SMP opened on September 13, 2025 as a four-hour Saturday session for a group of friends. This is how it got from there to here.
+xinabox SMP opened on September 13, 2025 as a four-hour Saturday session for a group of friends. This is how it got from there to here. Most pages also have their own history at the bottom. Every event is on the [events page](events.md).
 
 ## 2025: the weekly server
 
@@ -28,6 +28,7 @@ xinabox SMP opened on September 13, 2025 as a four-hour Saturday session for a g
 
 - **Apr 25:** The casino has its grand reopening, with a drop party.
 - **Jul 1:** Update to Minecraft 26.2.
+- **July:** World Cup event. Players trade hidden soccer balls for team name colors and uniforms.
 - **Aug 10–17:** jon's Seaside Parkour contest. gappo, Gianni and Fie are the first three to finish in under 8 seconds.
 
 ## Fall 2026: the server takes off
@@ -41,7 +42,7 @@ xinabox SMP opened on September 13, 2025 as a four-hour Saturday session for a g
 - **Oct 16:** Halloween event begins. Mobs drop pumpkins to trade for prizes, and a giant pumpkin appears at the colosseum the next day.
 - **Oct 16:** The horse racing league runs its first races. CaptainGZMan wins race 1.
 - **Oct 17:** 30 players are online for a trial at the new courthouse.
-- **Nov 6–8:** Fall leaves event. Each player finds only one leaf color, so everyone has to trade to get all five.
+- **Nov 5–8:** Fall leaves event. Each player finds only one leaf color, so everyone has to trade to get all five.
 - **Nov 11:** 173 different players log in, a one-day record at the time.
 - **Nov 12:** The first Kraken is defeated.
 - **Nov 20:** The Thanksgiving Turkey event. Five players set a table with food to summon the turkey, then fight it.

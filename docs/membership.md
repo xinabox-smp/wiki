@@ -21,3 +21,10 @@ Keep playing while staff look at it. You'll be told in game. If you're not accep
 ## Trusted players
 
 New members can't use TNT, place lava, summon withers or place end crystals. Staff unlock those for trusted players.
+
+## History
+
+| Date | Change |
+|---|---|
+| Dec 23, 2025 | New players can apply to join. |
+| Nov 10, 2026 | Visitors can play survival before they become members. |
