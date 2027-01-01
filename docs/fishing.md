@@ -50,3 +50,4 @@ You can only fish on one of your accounts at a time.
 | Nov 26, 2026 | Whirlpools, Lucky Axolotls, the fish shop and Autobundle are added. |
 | Nov 28, 2026 | New finds no longer have a tier line, so they stack. `/plain` removes it from old ones. |
 | Dec 16, 2026 | Autoshulker is added. |
+| Dec 26, 2026 | Red and Blue Buoys, the Squid Tank and the Dolphin Tank are added. |

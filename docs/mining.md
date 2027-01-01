@@ -42,3 +42,4 @@ Mining Luck makes better tiers more likely. It comes from [mining gear](gear.md)
 | Nov 30, 2026 | Mining Luck becomes separate from Fishing Luck, and the hourly limits are removed. |
 | Dec 2, 2026 | Mining gear and the Copper Golem pet are added. Netherrack finds far fewer boxes. |
 | Dec 12, 2026 | `/nightvision` is added. |
+| Dec 26, 2026 | Overtime and Hazard Pay Chests are added. |

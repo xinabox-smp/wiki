@@ -23,3 +23,5 @@ Type `/foodbank donate`, put food or shulker boxes of food in, and close it. Shu
 | Oct 2, 2026 | Food bank opens, with rewards for donations. |
 | Nov 10, 2026 | `/foodbank donate` is added. |
 | Nov 12, 2026 | `/fish autodonate` is added. |
+| Nov 19, 2026 | The first Food Bank Donor Tokens are earned. |
+| Dec 20, 2026 | Tokens become a balance, and the food bank shop opens. |

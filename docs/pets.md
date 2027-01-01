@@ -46,4 +46,4 @@ The Axolotl gives Fishing Luck while it's near you. They get luckier as you fish
 | Nov 28, 2026 | Pets can show their names, in any name color you own. |
 | Dec 2, 2026 | Copper Golem added, with levels. |
 | Dec 16, 2026 | Lucky Slime added. |
-| Dec 20, 2026 | Pets can be arranged in `/pets` and used in [trade-ups](gear.md#trading-up). |
+| Dec 18, 2026 | Pets can be arranged in `/pets` and used in [trade-ups](gear.md#trading-up). |

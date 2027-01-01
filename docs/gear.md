@@ -41,4 +41,4 @@ You can mix items from fishing, mining and voting. Each item is a ticket for the
 | Dec 2, 2026 | Mining gear, rerolls and the wardrobe are added. |
 | Dec 12, 2026 | The wardrobe remembers sets instead of storing them, so your armor stays with you. |
 | Dec 16, 2026 | Voting gear added. |
-| Dec 20, 2026 | Trading up added. |
+| Dec 18, 2026 | Trading up added. |

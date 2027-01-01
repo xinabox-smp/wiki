@@ -34,3 +34,6 @@ Some hats, like the Cobblestone and the Frog Helmet, each have their own number 
 | Nov 6, 2026 | Fall leaves name color. |
 | Nov 20, 2026 | Fade name colors added. |
 | Nov 30, 2026 | Stone and Ore name colors added. Series 4 raffle: Midnight, Denim and Ultraviolet. |
+| Dec 20, 2026 | Colored name tags, to use your name colors on items. |
+| Dec 26, 2026 | Beach name color replaces Seaweed. |
+| Dec 31, 2026 | Fireworks name color and New Year 2027 particle. |

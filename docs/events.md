@@ -10,13 +10,23 @@ Every event the server has had, newest first: when it ran, how it worked and wha
 
 {{events-list}}
 
+## 2027
+
+### January Build Competition
+
+{{event:2027-01-09:2027-01-23}}
+
+**How it works:** a two-week building competition run by the mods. The rules are in Discord.
+
+**What players get:** first place wins the Rainbow name color.
+
 ## 2026
 
 ### New Year's 2027
 
 {{event:2026-12-31:2027-01-01}}
 
-Everyone can wear the Fireworks name color for free. Turn it on in `/cosmetics`. It turns off by itself when New Year's Day ends.
+Everyone can wear the Fireworks name color and the New Year 2027 particle for free. Turn them on in `/cosmetics`. They turn off by themselves when New Year's Day ends.
 
 The first year of [dedication badges](badges.md) also starts on January 1.
 
@@ -26,7 +36,7 @@ The first year of [dedication badges](badges.md) also starts on January 1.
 
 **How it works:** a new door opened every day from December 1 to 25. Do the door's task, then claim the reward in `/advent`. Missed doors can be done until December 31. It's for members, and alts count as one person.
 
-**Hidden presents** were placed all around the world. Break one for a chance at fishing, mining or present loot. Players had found more than 22,000 by the middle of December.
+**Hidden presents** were placed all around the world. Break one for a chance at fishing, mining or present loot. Players opened more than 54,000 by December 31.
 
 **Rewards:**
 
@@ -59,7 +69,7 @@ The first year of [dedication badges](badges.md) also starts on January 1.
 | 25 | Visit the Christmas tree at spawn | Snowflake name color and the Christmas 2026 trophy |
 
 - **21 doors:** the Frostbite Aura.
-- **All 25 doors:** the trophy is silver, or gold if you found a lot of hidden presents.
+- **All 25 doors:** the trophy is silver, or gold if you opened at least 1,000 hidden presents. 29 players finished: 10 gold and 19 silver.
 
 ### Chanukah 2026
 
@@ -78,13 +88,13 @@ The first year of [dedication badges](badges.md) also starts on January 1.
 | 7 | Play actively for 30 minutes | 10 gelt |
 | 8 | Visit the fully lit menorah | 10 gelt and the Festival of Lights name color |
 
-The Gelt Shop's biggest prizes were the candle fox pet for 20 gelt and the Crown of Lights particle for 25 gelt.
+The Gelt Shop's biggest prizes were the candle fox pet for 20 gelt and the Crown of Lights particle for 25 gelt. 32 players finished all eight nights.
 
 ### Community Series 4 raffle
 
 {{event:2026-11-24:2026-11-29}}
 
-**How it worked:** players sent in their own name colors, and everyone voted for their 3 favorites. The top three became Community Series 4. It cost 10 diamonds to enter the raffle, one entry per person.
+**How it worked:** players sent in their own name colors, and everyone voted for their 3 favorites. 62 people voted. The top three became Community Series 4. It cost 10 diamonds to enter the raffle, one entry per person.
 
 **What players got:** 39 players entered and 15 won.
 
@@ -160,7 +170,7 @@ Mobs also had a tiny chance to drop a Creeper Pumpkin. Only 29 dropped.
 
 {{event:2026-07-15:2026-07-19:July 2026}}
 
-**How it worked:** soccer balls were hidden around the server. Players traded the ones they found at the World Cup shop in the town hall.
+**How it worked:** 70 soccer balls were hidden around the server. Players traded the ones they found at the World Cup shop in the town hall.
 
 **What players got:** Argentina, England, France and Spain name colors, and a uniform for each of those teams.
 

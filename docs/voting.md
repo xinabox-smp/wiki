@@ -20,3 +20,4 @@ Place a Vote Box to open it. `/vote box` shows what's inside and the chances.
 |---|---|
 | Dec 12, 2026 | Voting rewards, streaks and vote parties are added. |
 | Dec 16, 2026 | Vote Boxes, voting gear and the Lucky Slime are added. |
+| Dec 26, 2026 | Linked alts share vote rewards. |

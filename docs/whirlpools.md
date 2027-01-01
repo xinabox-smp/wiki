@@ -38,4 +38,4 @@ Keys are a legendary fishing catch. Whirlpools also give them as epic and legend
 
 | Date | Change |
 |---|---|
-| Nov 26, 2026 | Whirlpools, Nautilus Keys and the Ancient Nautilus are added. |
+| Nov 25, 2026 | Whirlpools, Nautilus Keys and the Ancient Nautilus are added. |

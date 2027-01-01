@@ -21,3 +21,4 @@ Undo with `/unignore` and `/unhide`.
 | Nov 16, 2026 | `/report` is added. |
 | Nov 19, 2026 | `/hide` is added. |
 | Dec 16, 2026 | Type `[item]` in chat to show the item you're holding. |
+| Dec 26, 2026 | `/hide` hides pets too. |
