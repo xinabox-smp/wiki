@@ -1,20 +1,10 @@
 # Bosses
 
-There are altar bosses and sea bosses.
+You can fight three bosses: the Giant Skeleton at its altar, and the Kraken and the Ancient Nautilus at sea.
 
-## Altar bosses
+## The Giant Skeleton
 
-Players throw diamonds into the altar's hopper, and when the cost is reached, the boss appears.
-
-| Boss | Cost |
-|---|---|
-| Giant Skeleton | 50 diamonds |
-| Frostmaw | 64 diamonds |
-| The Iron Colossus | 64 diamonds |
-| The Great Pumpkin | 64 diamonds |
-| The Thanksgiving Turkey | 64 diamonds |
-
-The boss changes through the year, so check which one is at the altar.
+Players throw diamonds into the altar's hopper. When it reaches 50 diamonds, the Giant Skeleton appears.
 
 ## The Kraken
 
@@ -43,6 +33,15 @@ The Nautilus has 800 health. Summon it by throwing a Nautilus Key into a [whirlp
 - Maces do half damage to them.
 - They leave after 15 minutes.
 
+## Past event bosses
+
+These bosses were only for their events. They're discontinued, so you can't summon or fight them anymore.
+
+| Boss | Event |
+|---|---|
+| The Great Pumpkin | [Halloween 2026](events.md#halloween-2026) |
+| The Thanksgiving Turkey | [Thanksgiving 2026](events.md#thanksgiving-turkey) |
+
 ## Loot
 
 Loot is shared by rolls. Everyone who helps can get some, and dealing damage or giving diamonds earns more.
@@ -61,8 +60,7 @@ Loot is shared by rolls. Everyone who helps can get some, and dealing damage or 
 | Date | Change |
 |---|---|
 | Oct 11, 2026 | Boss altar added, with the Giant Skeleton. |
-| Oct 17, 2026 | The Great Pumpkin added for Halloween. |
+| Oct 17, 2026 | The Great Pumpkin added for the Halloween event. |
 | Nov 12, 2026 | The Kraken added. |
-| Nov 19, 2026 | Frostmaw and the Iron Colossus added. |
 | Nov 20, 2026 | The Thanksgiving Turkey event. |
 | Nov 26, 2026 | The Ancient Nautilus added. |

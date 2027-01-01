@@ -1,6 +1,6 @@
 # xinabox SMP Wiki
 
-A friendly Java Edition survival server. Build a base, trade in player shops, collect cosmetics, fight altar bosses and join events.
+A friendly Java Edition survival server. Build a base, trade in player shops, collect cosmetics, fight bosses and join events.
 
 ## New here?
 
