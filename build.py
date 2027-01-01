@@ -1,5 +1,5 @@
 """Builds the wiki into site/. Needs only Python, nothing to install.   python build.py"""
-import html, json, re, shutil, sys
+import hashlib, html, json, re, shutil, sys
 from datetime import date
 from pathlib import Path
 ROOT = Path(__file__).parent
@@ -187,5 +187,10 @@ def main():
             index.append({'u': f'{k}.html' + (f'#{m[1]}' if m else ''), 'p': label(k), 'h': text(m[2]) if m else '', 't': text(part[m.end():] if m else re.sub(r'<h1.*?</h1>', '', part))})
     (OUT / 'search-index.js').write_text('window.SEARCH=' + json.dumps(index, ensure_ascii=False).replace('</', '<\\/'), encoding='utf8')
     (OUT / '.nojekyll').write_text('')
+    # a new ?v= whenever one of these changes, so nobody's browser mixes an old one with a new page
+    for f in OUT.glob('*.html'):
+        page = f.read_text(encoding='utf8')
+        for a in ('style.css', 'wiki.js', 'search-index.js'): page = page.replace(f'"{a}"', f'"{a}?v={hashlib.md5((OUT / a).read_bytes()).hexdigest()[:8]}"')
+        f.write_text(page, encoding='utf8', newline='\n')
     print(f'Built {len(pages)} pages into {OUT}')
 main()

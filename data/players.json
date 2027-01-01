@@ -130,10 +130,10 @@
    ]
   ],
   "particles": [
-   "<#3054B8>Whirlpool Particle Effect",
-   "<gold>Crown of Lights Particle Effect",
-   "<aqua>Frostbite Aura",
-   "<#FFC828>New Year 2027 <white>Particle Effect"
+   "Whirlpool",
+   "Crown of Lights",
+   "Frostbite Aura",
+   "New Year 2027"
   ],
   "records": [
    [
@@ -374,11 +374,11 @@
    ]
   ],
   "particles": [
-   "<red>Hearts Particle Effect",
-   "<#3054B8>Whirlpool Particle Effect",
-   "<white>Snowfall Particle Effect",
-   "<gray>Stone Sneak Particle Effect",
-   "<gold>Crown of Lights Particle Effect"
+   "Hearts",
+   "Whirlpool",
+   "Snowfall",
+   "Stone Sneak",
+   "Crown of Lights"
   ],
   "records": [
    [
@@ -586,12 +586,12 @@
    ]
   ],
   "particles": [
-   "<#5FD3E8>Soul Particle Effect",
-   "<white>Snowfall Particle Effect",
-   "<gray>Stone Sneak Particle Effect",
-   "<aqua>Diamond Soles Particle Effect",
-   "<gold>Crown of Lights Particle Effect",
-   "<#FFC828>New Year 2027 <white>Particle Effect"
+   "Soul",
+   "Snowfall",
+   "Stone Sneak",
+   "Diamond Soles",
+   "Crown of Lights",
+   "New Year 2027"
   ],
   "records": [
    [
@@ -840,11 +840,11 @@
    ]
   ],
   "particles": [
-   "<red>Hearts Particle Effect",
-   "<#5FD3E8>Soul Particle Effect",
-   "<gray>Stone Sneak Particle Effect",
-   "<gold>Crown of Lights Particle Effect",
-   "<#FFC828>New Year 2027 <white>Particle Effect"
+   "Hearts",
+   "Soul",
+   "Stone Sneak",
+   "Crown of Lights",
+   "New Year 2027"
   ],
   "records": [
    [
@@ -1096,10 +1096,10 @@
    ]
   ],
   "particles": [
-   "<white>Snowfall Particle Effect",
-   "<gold>Crown of Lights Particle Effect",
-   "<aqua>Frostbite Aura",
-   "<#FFC828>New Year 2027 <white>Particle Effect"
+   "Snowfall",
+   "Crown of Lights",
+   "Frostbite Aura",
+   "New Year 2027"
   ],
   "records": [
    [
@@ -1282,13 +1282,13 @@
    ]
   ],
   "particles": [
-   "<#5FD3E8>Soul Particle Effect",
-   "<#3054B8>Whirlpool Particle Effect",
-   "<white>Snowfall Particle Effect",
-   "<gray>Stone Sneak Particle Effect",
-   "<gold>Crown of Lights Particle Effect",
-   "<aqua>Frostbite Aura",
-   "<#FFC828>New Year 2027 <white>Particle Effect"
+   "Soul",
+   "Whirlpool",
+   "Snowfall",
+   "Stone Sneak",
+   "Crown of Lights",
+   "Frostbite Aura",
+   "New Year 2027"
   ],
   "records": [
    [
@@ -1568,13 +1568,13 @@
    ]
   ],
   "particles": [
-   "<#5FD3E8>Soul Particle Effect",
-   "<#3054B8>Whirlpool Particle Effect",
-   "<white>Snowfall Particle Effect",
-   "<gray>Stone Sneak Particle Effect",
-   "<gold>Crown of Lights Particle Effect",
-   "<aqua>Frostbite Aura",
-   "<#FFC828>New Year 2027 <white>Particle Effect"
+   "Soul",
+   "Whirlpool",
+   "Snowfall",
+   "Stone Sneak",
+   "Crown of Lights",
+   "Frostbite Aura",
+   "New Year 2027"
   ],
   "records": [
    [
@@ -1603,9 +1603,9 @@
   "api": {
    "playtime": {
     "name": "JohnIsLucki",
-    "active_minutes": 14575,
-    "total_minutes": 22698,
-    "afk_minutes": 8122
+    "active_minutes": 14571,
+    "total_minutes": 22704,
+    "afk_minutes": 8133
    },
    "diamonds": {
     "name": "JohnIsLucki",
@@ -1614,7 +1614,7 @@
     "blocks": 187,
     "in_shops": 0,
     "rank": 14,
-    "updated": 1798826441854
+    "updated": 1798826801857
    },
    "fishing": {
     "uncommon": 833,
@@ -1635,7 +1635,7 @@
     "epic": 8
    },
    "stats": {
-    "play_time_minutes": 22694,
+    "play_time_minutes": 22699,
     "deaths": 52,
     "mob_kills": 88909,
     "player_kills": 49,
@@ -1742,9 +1742,9 @@
    ]
   ],
   "particles": [
-   "<#5FD3E8>Soul Particle Effect",
-   "<white>Snowfall Particle Effect",
-   "<aqua>Frostbite Aura"
+   "Soul",
+   "Snowfall",
+   "Frostbite Aura"
   ],
   "records": [
    [
@@ -2064,14 +2064,14 @@
    ]
   ],
   "particles": [
-   "<red>Hearts Particle Effect",
-   "<#5FD3E8>Soul Particle Effect",
-   "<#3054B8>Whirlpool Particle Effect",
-   "<white>Snowfall Particle Effect",
-   "<gray>Stone Sneak Particle Effect",
-   "<gold>Crown of Lights Particle Effect",
-   "<aqua>Frostbite Aura",
-   "<#FFC828>New Year 2027 <white>Particle Effect"
+   "Hearts",
+   "Soul",
+   "Whirlpool",
+   "Snowfall",
+   "Stone Sneak",
+   "Crown of Lights",
+   "Frostbite Aura",
+   "New Year 2027"
   ],
   "records": [
    [
@@ -2155,7 +2155,7 @@
   },
   "colors": [],
   "particles": [
-   "<#5FD3E8>Soul Particle Effect"
+   "Soul"
   ],
   "records": [
    [
@@ -2337,12 +2337,12 @@
    ]
   ],
   "particles": [
-   "<red>Hearts Particle Effect",
-   "<#5FD3E8>Soul Particle Effect",
-   "<white>Snowfall Particle Effect",
-   "<gold>Crown of Lights Particle Effect",
-   "<aqua>Frostbite Aura",
-   "<#FFC828>New Year 2027 <white>Particle Effect"
+   "Hearts",
+   "Soul",
+   "Snowfall",
+   "Crown of Lights",
+   "Frostbite Aura",
+   "New Year 2027"
   ],
   "records": [
    [
@@ -2649,11 +2649,11 @@
    ]
   ],
   "particles": [
-   "<red>Hearts Particle Effect",
-   "<#3054B8>Whirlpool Particle Effect",
-   "<white>Snowfall Particle Effect",
-   "<gold>Crown of Lights Particle Effect",
-   "<#FFC828>New Year 2027 <white>Particle Effect"
+   "Hearts",
+   "Whirlpool",
+   "Snowfall",
+   "Crown of Lights",
+   "New Year 2027"
   ],
   "records": [
    [
@@ -2918,15 +2918,15 @@
    ]
   ],
   "particles": [
-   "<red>Hearts Particle Effect",
-   "<#5FD3E8>Soul Particle Effect",
-   "<#3054B8>Whirlpool Particle Effect",
-   "<white>Snowfall Particle Effect",
-   "<gray>Stone Sneak Particle Effect",
-   "<aqua>Diamond Soles Particle Effect",
-   "<gold>Crown of Lights Particle Effect",
-   "<aqua>Frostbite Aura",
-   "<#FFC828>New Year 2027 <white>Particle Effect"
+   "Hearts",
+   "Soul",
+   "Whirlpool",
+   "Snowfall",
+   "Stone Sneak",
+   "Diamond Soles",
+   "Crown of Lights",
+   "Frostbite Aura",
+   "New Year 2027"
   ],
   "records": [
    [
@@ -3105,11 +3105,11 @@
    ]
   ],
   "particles": [
-   "<red>Hearts Particle Effect",
-   "<white>Snowfall Particle Effect",
-   "<gold>Crown of Lights Particle Effect",
-   "<aqua>Frostbite Aura",
-   "<#FFC828>New Year 2027 <white>Particle Effect"
+   "Hearts",
+   "Snowfall",
+   "Crown of Lights",
+   "Frostbite Aura",
+   "New Year 2027"
   ],
   "records": [
    [
@@ -3370,14 +3370,14 @@
    ]
   ],
   "particles": [
-   "<red>Hearts Particle Effect",
-   "<#3054B8>Whirlpool Particle Effect",
-   "<white>Snowfall Particle Effect",
-   "<gray>Stone Sneak Particle Effect",
-   "<aqua>Diamond Soles Particle Effect",
-   "<gold>Crown of Lights Particle Effect",
-   "<aqua>Frostbite Aura",
-   "<#FFC828>New Year 2027 <white>Particle Effect"
+   "Hearts",
+   "Whirlpool",
+   "Snowfall",
+   "Stone Sneak",
+   "Diamond Soles",
+   "Crown of Lights",
+   "Frostbite Aura",
+   "New Year 2027"
   ],
   "records": [
    [
@@ -3695,10 +3695,10 @@
    ]
   ],
   "particles": [
-   "<#5FD3E8>Soul Particle Effect",
-   "<white>Snowfall Particle Effect",
-   "<gold>Crown of Lights Particle Effect",
-   "<aqua>Frostbite Aura"
+   "Soul",
+   "Snowfall",
+   "Crown of Lights",
+   "Frostbite Aura"
   ],
   "records": [
    [
@@ -3942,11 +3942,11 @@
    ]
   ],
   "particles": [
-   "<red>Hearts Particle Effect",
-   "<white>Snowfall Particle Effect",
-   "<gold>Crown of Lights Particle Effect",
-   "<aqua>Frostbite Aura",
-   "<#FFC828>New Year 2027 <white>Particle Effect"
+   "Hearts",
+   "Snowfall",
+   "Crown of Lights",
+   "Frostbite Aura",
+   "New Year 2027"
   ],
   "records": [
    [

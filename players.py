@@ -37,9 +37,9 @@ def get(url, raw=False):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'generic-client/1.0'}), timeout=20) as r:
                 return r.read() if raw else json.load(r)
-        except Exception:
+        except Exception as e:
             if n == 2: raise
-            time.sleep(3)
+            time.sleep(25 if getattr(e, 'code', 0) == 429 else 3)  # 429: the server takes 120 requests a minute
 
 # ---------- the skin, drawn standing and turned a little ----------
 def draw_skin(data, slim):
@@ -134,7 +134,7 @@ def main():
                    'api': {k: p.get(k) for k in ('playtime', 'diamonds', 'fishing', 'mining', 'stats')},
                    'more': {'flown': s.get('minecraft:custom', {}).get('minecraft:aviate_one_cm', 0), 'block': top(s, 'mined'), 'mob': top(s, 'killed')},
                    'colors': [[names[c], colors[names[c]]] for c in own.get('name-color', []) if c in names and names[c] in colors],
-                   'particles': [names[c] for c in own.get('particle', []) if c in names],
+                   'particles': [re.sub(r'\s+Particle( Effect)?$', '', re.sub(r'<[^>]*>', '', names[c])).strip() for c in own.get('particle', []) if c in names],
                    'records': sorted(([n, l, v] for r in records if r for who, n, l, v in r if who == name), key=lambda r: r[0]) if all(records) else old.get('records', [])}
         except Exception as x: print(f'{name}: numbers stay as they were ({x})'); new = dict(old)
         try:
