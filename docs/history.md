@@ -33,11 +33,11 @@ xinabox SMP opened on September 13, 2025 as a four-hour Saturday session for a g
 - **Jul 1:** Update to Minecraft 26.2.
 - **July:** World Cup event. 70 soccer balls are hidden around the map, and players trade them for team name colors and uniforms.
 - **Aug 4–6:** Players hunt for the missing dragon egg.
-- **Aug 10–17:** jon's Seaside Parkour contest. gappo, Gianni and Fie are the first three to finish in under 8 seconds.
+- **Aug 10–17:** jon's Seaside Parkour contest. SirGappo, CaptainGZMan and Fie are the first three to finish in under 8 seconds.
 
 ## Fall 2026: the server takes off
 
-- **Sep 26:** Update to 26.3. The border grows from 3,000 to 4,000 blocks from the center, which makes the world 8,000 by 8,000. Everyone gets a player ID in the order they joined. A bug gives gappo #1 at first; once it is fixed, xinabox is #1.
+- **Sep 26:** Update to 26.3. The border grows from 3,000 to 4,000 blocks from the center, which makes the world 8,000 by 8,000. Everyone gets a player ID in the order they joined. A bug gives SirGappo #1 at first; once it is fixed, xinabox is #1.
 - **Sep 28:** `/dia` arrives.
 - **Sep 30:** The server's 1st birthday event, with limited birthday armor and the rainbow name color.
 - **Oct 2:** The [food bank](food-bank.md) starts giving rewards for donations.

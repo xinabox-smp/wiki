@@ -164,7 +164,7 @@ Mobs also had a tiny chance to drop a Creeper Pumpkin. Only 29 dropped.
 
 **How it worked:** jon built a parkour course in Seaside City. The first three players to finish in under 8 seconds and send a video won.
 
-**What players got:** $50 each from jon, for gappo, Gianni and Fie.
+**What players got:** $50 each from jon, for SirGappo, CaptainGZMan and Fie.
 
 ### World Cup 2026
 
