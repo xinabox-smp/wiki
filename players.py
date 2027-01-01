@@ -133,7 +133,7 @@ def main():
                    'checked': f'{datetime.now(east):%B %d, %Y}'.replace(' 0', ' '),
                    'api': {k: p.get(k) for k in ('playtime', 'diamonds', 'fishing', 'mining', 'stats')},
                    'more': {'flown': s.get('minecraft:custom', {}).get('minecraft:aviate_one_cm', 0), 'block': top(s, 'mined'), 'mob': top(s, 'killed')},
-                   'colors': [[names[c], colors[names[c]]] for c in own.get('name-color', []) if c in names and names[c] in colors],
+                   'colors': [[n, colors.get(n, [])] for n in (re.sub(r'(?i)\s+name colou?r$', '', re.sub(r'<[^>]*>', '', names[c])).strip() for c in own.get('name-color', []) if c in names)],
                    'particles': [re.sub(r'\s+Particle( Effect)?$', '', re.sub(r'<[^>]*>', '', names[c])).strip() for c in own.get('particle', []) if c in names],
                    'records': sorted(([n, l, v] for r in records if r for who, n, l, v in r if who == name), key=lambda r: r[0]) if all(records) else old.get('records', [])}
         except Exception as x: print(f'{name}: numbers stay as they were ({x})'); new = dict(old)

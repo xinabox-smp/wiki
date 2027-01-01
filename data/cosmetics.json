@@ -507,5 +507,49 @@
   "from": "Voting Reward",
   "released": "",
   "colors": []
+ },
+ {
+  "name": "Beach",
+  "kind": "name",
+  "from": "Epic fishing find",
+  "released": "Dec 2026",
+  "colors": [
+   "#43D5EE",
+   "#977C5E",
+   "#DACFA3",
+   "#E7E4BB",
+   "#DACFA3",
+   "#977C5E",
+   "#4186E8"
+  ]
+ },
+ {
+  "name": "Fireworks",
+  "kind": "name",
+  "from": "New Year's 2027",
+  "released": "Dec 2026",
+  "colors": [
+   "#3E5096",
+   "#FF4646",
+   "#FFC828",
+   "#50FF78",
+   "#46C8FF",
+   "#DC5AFF",
+   "#FF78C8"
+  ]
+ },
+ {
+  "name": "Frostbite Aura",
+  "kind": "particle",
+  "from": "Christmas 2026 Advent Calendar",
+  "released": "Dec 2026",
+  "colors": []
+ },
+ {
+  "name": "New Year 2027",
+  "kind": "particle",
+  "from": "New Year's 2027",
+  "released": "Dec 2026",
+  "colors": []
  }
 ]
