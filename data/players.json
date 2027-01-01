@@ -1,0 +1,3960 @@
+{
+ "Alvii_": {
+  "uuid": "a0a77299-5019-4592-bb6e-0c93bc5ac1fd",
+  "id": 18,
+  "joined": "Sep 13, 2025",
+  "checked": "January 1, 2027",
+  "api": {
+   "playtime": {
+    "name": "Alvii_",
+    "active_minutes": 15432,
+    "total_minutes": 19191,
+    "afk_minutes": 3758
+   },
+   "diamonds": {
+    "name": "Alvii_",
+    "total": 2,
+    "loose": 2,
+    "blocks": 0,
+    "in_shops": 0,
+    "rank": 169,
+    "updated": 1798772460803
+   },
+   "fishing": {
+    "uncommon": 606,
+    "total": 2755,
+    "common": 1782,
+    "legendary": 4,
+    "rare": 226,
+    "junk": 85,
+    "epic": 52
+   },
+   "mining": {
+    "uncommon": 140,
+    "total": 599,
+    "common": 313,
+    "legendary": 2,
+    "rare": 48,
+    "junk": 85,
+    "epic": 11
+   },
+   "stats": {
+    "play_time_minutes": 19191,
+    "deaths": 32,
+    "mob_kills": 12017,
+    "player_kills": 2,
+    "fish_caught": 2655,
+    "blocks_mined": 338240,
+    "items_crafted": 117780,
+    "walked_km": 999.00139,
+    "jumps": 266630
+   }
+  },
+  "more": {
+   "flown": 180338756,
+   "block": [
+    "Grass block",
+    71812
+   ],
+   "mob": [
+    "Enderman",
+    6061
+   ]
+  },
+  "colors": [
+   [
+    "Neon Bloom",
+    [
+     "#F725A9"
+    ]
+   ],
+   [
+    "Light Green Apple",
+    [
+     "#BAFFC2"
+    ]
+   ],
+   [
+    "Light Orange",
+    [
+     "#F9AC62"
+    ]
+   ],
+   [
+    "Seaweed",
+    [
+     "#485E27",
+     "#415222",
+     "#5A662E",
+     "#485E27",
+     "#54602B",
+     "#5F712B",
+     "#617D26",
+     "#485E27"
+    ]
+   ],
+   [
+    "Denim",
+    [
+     "#00618B"
+    ]
+   ],
+   [
+    "Spruce",
+    [
+     "#24614d"
+    ]
+   ],
+   [
+    "Candy Cane",
+    [
+     "#FFFFFF",
+     "#FF0000"
+    ]
+   ],
+   [
+    "Festival of Lights",
+    [
+     "#1E5BFF",
+     "#FFFFFF"
+    ]
+   ],
+   [
+    "Amethyst",
+    [
+     "#9B6FD6",
+     "#FFFFFF",
+     "#F3DBFF",
+     "#FFCBFF"
+    ]
+   ]
+  ],
+  "particles": [
+   "<#3054B8>Whirlpool Particle Effect",
+   "<gold>Crown of Lights Particle Effect",
+   "<aqua>Frostbite Aura",
+   "<#FFC828>New Year 2027 <white>Particle Effect"
+  ],
+  "records": [
+   [
+    1,
+    "Most oak logs chopped",
+    "5,012"
+   ],
+   [
+    3,
+    "Farthest by boat",
+    "108 km"
+   ]
+  ],
+  "skin": "https://textures.minecraft.net/texture/b926c6f9108d9d7839988cbc25aacc786f38a037409770f320feb094b072a6e9"
+ },
+ "Bleefy": {
+  "uuid": "0594085c-5f4f-46d9-875b-2309d7f90124",
+  "id": 139,
+  "joined": "Dec 9, 2025",
+  "checked": "January 1, 2027",
+  "api": {
+   "playtime": {
+    "name": "Bleefy",
+    "active_minutes": 24348,
+    "total_minutes": 32511,
+    "afk_minutes": 8163
+   },
+   "diamonds": {
+    "name": "Bleefy",
+    "total": 3614,
+    "loose": 23,
+    "blocks": 399,
+    "in_shops": 0,
+    "rank": 7,
+    "updated": 1798748291634
+   },
+   "fishing": {
+    "uncommon": 164,
+    "total": 804,
+    "common": 546,
+    "legendary": 1,
+    "rare": 49,
+    "junk": 30,
+    "epic": 14
+   },
+   "mining": {
+    "junk": 31,
+    "uncommon": 50,
+    "total": 218,
+    "epic": 2,
+    "common": 117,
+    "rare": 18
+   },
+   "stats": {
+    "play_time_minutes": 32511,
+    "deaths": 71,
+    "mob_kills": 75731,
+    "player_kills": 172,
+    "fish_caught": 740,
+    "blocks_mined": 644648,
+    "items_crafted": 183628,
+    "walked_km": 1362.22323,
+    "jumps": 390734
+   }
+  },
+  "more": {
+   "flown": 370615657,
+   "block": [
+    "Stone",
+    167650
+   ],
+   "mob": [
+    "Enderman",
+    55355
+   ]
+  },
+  "colors": [
+   [
+    "Valentine Pink",
+    [
+     "#FF69B4"
+    ]
+   ],
+   [
+    "Argentina",
+    [
+     "#6CACE4",
+     "#FFFFFF",
+     "#6CACE4"
+    ]
+   ],
+   [
+    "England",
+    [
+     "#FFFFFF",
+     "#CE1124",
+     "#FFFFFF"
+    ]
+   ],
+   [
+    "France",
+    [
+     "#000091",
+     "#FFFFFF",
+     "#E1000F"
+    ]
+   ],
+   [
+    "Spain",
+    [
+     "#AA151B",
+     "#F1BF00",
+     "#AA151B"
+    ]
+   ],
+   [
+    "Light Nougat",
+    [
+     "#F6D7B3"
+    ]
+   ],
+   [
+    "Classic Red",
+    [
+     "#FF5555"
+    ]
+   ],
+   [
+    "Witch Robe",
+    [
+     "#3E25BA"
+    ]
+   ],
+   [
+    "Jack o' Lantern",
+    [
+     "#000000",
+     "#fc791c"
+    ]
+   ],
+   [
+    "Zombie",
+    [
+     "#643cde",
+     "#69a130"
+    ]
+   ],
+   [
+    "Olive Green",
+    [
+     "#8A8F4A"
+    ]
+   ],
+   [
+    "Stormy Sky",
+    [
+     "#8a979e"
+    ]
+   ],
+   [
+    "Autumn Spectrum",
+    [
+     "#A3A85A",
+     "#8A8F4A",
+     "#E3B04B",
+     "#D9822B",
+     "#C4632F",
+     "#B5452F",
+     "#7A4A2E"
+    ]
+   ],
+   [
+    "Timber",
+    [
+     "#5C4033"
+    ]
+   ],
+   [
+    "Changing Leaves",
+    [
+     "#a80808",
+     "#e06112",
+     "#e0ad12"
+    ]
+   ],
+   [
+    "Seaweed",
+    [
+     "#485E27",
+     "#415222",
+     "#5A662E",
+     "#485E27",
+     "#54602B",
+     "#5F712B",
+     "#617D26",
+     "#485E27"
+    ]
+   ],
+   [
+    "Clownfish",
+    [
+     "#E56D05",
+     "#E56D05",
+     "#FFFFFF"
+    ]
+   ],
+   [
+    "Denim",
+    [
+     "#00618B"
+    ]
+   ],
+   [
+    "Ultraviolet",
+    [
+     "#C800FF"
+    ]
+   ],
+   [
+    "Spruce",
+    [
+     "#24614d"
+    ]
+   ],
+   [
+    "Candy Cane",
+    [
+     "#FFFFFF",
+     "#FF0000"
+    ]
+   ],
+   [
+    "Festival of Lights",
+    [
+     "#1E5BFF",
+     "#FFFFFF"
+    ]
+   ]
+  ],
+  "particles": [
+   "<red>Hearts Particle Effect",
+   "<#3054B8>Whirlpool Particle Effect",
+   "<white>Snowfall Particle Effect",
+   "<gray>Stone Sneak Particle Effect",
+   "<gold>Crown of Lights Particle Effect"
+  ],
+  "records": [
+   [
+    1,
+    "Most endermen defeated",
+    "55,355"
+   ],
+   [
+    2,
+    "Most animals bred",
+    "1,843"
+   ],
+   [
+    2,
+    "Most deepslate diamond ore mined",
+    "6,035"
+   ],
+   [
+    3,
+    "Most stone mined",
+    "167,650"
+   ],
+   [
+    3,
+    "Most spruce logs chopped",
+    "9,277"
+   ]
+  ],
+  "skin": "https://textures.minecraft.net/texture/22bb8e32eb1329773882e81901a464ba5991465e8db9d095a2515eb89c0b94f8"
+ },
+ "cadaver": {
+  "uuid": "5c1f8e6d-2d01-4fde-b18d-161fa111e835",
+  "id": 235,
+  "joined": "Sep 27, 2026",
+  "checked": "January 1, 2027",
+  "api": {
+   "playtime": {
+    "name": "cadaver",
+    "active_minutes": 18097,
+    "total_minutes": 26783,
+    "afk_minutes": 8685
+   },
+   "diamonds": {
+    "name": "cadaver",
+    "total": 4459,
+    "loose": 31,
+    "blocks": 492,
+    "in_shops": 0,
+    "rank": 6,
+    "updated": 1798813918279
+   },
+   "fishing": {
+    "uncommon": 1136,
+    "total": 4982,
+    "common": 3232,
+    "legendary": 7,
+    "rare": 383,
+    "junk": 141,
+    "epic": 83
+   },
+   "mining": {
+    "uncommon": 1296,
+    "total": 5889,
+    "common": 3213,
+    "legendary": 23,
+    "rare": 464,
+    "junk": 797,
+    "epic": 96
+   },
+   "stats": {
+    "play_time_minutes": 26783,
+    "deaths": 209,
+    "mob_kills": 48270,
+    "player_kills": 62,
+    "fish_caught": 4470,
+    "blocks_mined": 838096,
+    "items_crafted": 96835,
+    "walked_km": 1039.49819,
+    "jumps": 176587
+   }
+  },
+  "more": {
+   "flown": 229510307,
+   "block": [
+    "Stone",
+    277588
+   ],
+   "mob": [
+    "Enderman",
+    37354
+   ]
+  },
+  "colors": [
+   [
+    "Valentine Pink",
+    [
+     "#FF69B4"
+    ]
+   ],
+   [
+    "Rainbow",
+    []
+   ],
+   [
+    "Zombie",
+    [
+     "#643cde",
+     "#69a130"
+    ]
+   ],
+   [
+    "Olive Green",
+    [
+     "#8A8F4A"
+    ]
+   ],
+   [
+    "Stormy Sky",
+    [
+     "#8a979e"
+    ]
+   ],
+   [
+    "Timber",
+    [
+     "#5C4033"
+    ]
+   ],
+   [
+    "Changing Leaves",
+    [
+     "#a80808",
+     "#e06112",
+     "#e0ad12"
+    ]
+   ],
+   [
+    "Underwater",
+    [
+     "#22ab70",
+     "#2751a1",
+     "#102852"
+    ]
+   ],
+   [
+    "Coral",
+    [
+     "#f6c9c9",
+     "#f2abf6",
+     "#d291df",
+     "#96cbdf",
+     "#5527ea"
+    ]
+   ],
+   [
+    "Seaweed",
+    [
+     "#485E27",
+     "#415222",
+     "#5A662E",
+     "#485E27",
+     "#54602B",
+     "#5F712B",
+     "#617D26",
+     "#485E27"
+    ]
+   ],
+   [
+    "Denim",
+    [
+     "#00618B"
+    ]
+   ],
+   [
+    "Ultraviolet",
+    [
+     "#C800FF"
+    ]
+   ],
+   [
+    "Midnight",
+    [
+     "#183278"
+    ]
+   ],
+   [
+    "Spruce",
+    [
+     "#24614d"
+    ]
+   ],
+   [
+    "Candy Cane",
+    [
+     "#FFFFFF",
+     "#FF0000"
+    ]
+   ],
+   [
+    "Festival of Lights",
+    [
+     "#1E5BFF",
+     "#FFFFFF"
+    ]
+   ]
+  ],
+  "particles": [
+   "<#5FD3E8>Soul Particle Effect",
+   "<white>Snowfall Particle Effect",
+   "<gray>Stone Sneak Particle Effect",
+   "<aqua>Diamond Soles Particle Effect",
+   "<gold>Crown of Lights Particle Effect",
+   "<#FFC828>New Year 2027 <white>Particle Effect"
+  ],
+  "records": [
+   [
+    2,
+    "Most mining boxes",
+    "5,889"
+   ],
+   [
+    2,
+    "Most legendary mining boxes",
+    "23"
+   ],
+   [
+    2,
+    "Most stone mined",
+    "277,588"
+   ],
+   [
+    3,
+    "Most shulker boxes opened",
+    "20,924"
+   ],
+   [
+    3,
+    "Most endermen defeated",
+    "37,354"
+   ]
+  ],
+  "skin": "https://textures.minecraft.net/texture/a8c249fe58ef0b48e77ffc5d56c75113e178f11c64300216761314c28c250503"
+ },
+ "CaptainGZMan": {
+  "uuid": "d0d42700-733d-4ce8-a1af-855611fa97ce",
+  "id": 7,
+  "joined": "Sep 13, 2025",
+  "checked": "January 1, 2027",
+  "api": {
+   "playtime": {
+    "name": "CaptainGZMan",
+    "active_minutes": 17002,
+    "total_minutes": 19459,
+    "afk_minutes": 2456
+   },
+   "diamonds": {
+    "name": "CaptainGZMan",
+    "total": 2959,
+    "loose": 169,
+    "blocks": 310,
+    "in_shops": 0,
+    "rank": 11,
+    "updated": 1798782139323
+   },
+   "fishing": {
+    "uncommon": 277,
+    "total": 1105,
+    "common": 719,
+    "legendary": 2,
+    "rare": 83,
+    "junk": 11,
+    "epic": 13
+   },
+   "mining": {
+    "uncommon": 771,
+    "total": 3421,
+    "common": 1885,
+    "legendary": 7,
+    "rare": 244,
+    "junk": 466,
+    "epic": 48
+   },
+   "stats": {
+    "play_time_minutes": 19459,
+    "deaths": 147,
+    "mob_kills": 40805,
+    "player_kills": 38,
+    "fish_caught": 1182,
+    "blocks_mined": 703706,
+    "items_crafted": 213444,
+    "walked_km": 895.62332,
+    "jumps": 273419
+   }
+  },
+  "more": {
+   "flown": 385987006,
+   "block": [
+    "Basalt",
+    223540
+   ],
+   "mob": [
+    "Enderman",
+    14462
+   ]
+  },
+  "colors": [
+   [
+    "Dark Aqua",
+    [
+     "#00AAAA"
+    ]
+   ],
+   [
+    "Light Raspberry",
+    [
+     "#DF4065"
+    ]
+   ],
+   [
+    "Safety Yellow",
+    [
+     "#EED202"
+    ]
+   ],
+   [
+    "Neon Bloom",
+    [
+     "#F725A9"
+    ]
+   ],
+   [
+    "Cornflower Blue",
+    [
+     "#6495ED"
+    ]
+   ],
+   [
+    "Light Orange",
+    [
+     "#F9AC62"
+    ]
+   ],
+   [
+    "Valentine Pink",
+    [
+     "#FF69B4"
+    ]
+   ],
+   [
+    "Argentina",
+    [
+     "#6CACE4",
+     "#FFFFFF",
+     "#6CACE4"
+    ]
+   ],
+   [
+    "England",
+    [
+     "#FFFFFF",
+     "#CE1124",
+     "#FFFFFF"
+    ]
+   ],
+   [
+    "France",
+    [
+     "#000091",
+     "#FFFFFF",
+     "#E1000F"
+    ]
+   ],
+   [
+    "Spain",
+    [
+     "#AA151B",
+     "#F1BF00",
+     "#AA151B"
+    ]
+   ],
+   [
+    "Light Nougat",
+    [
+     "#F6D7B3"
+    ]
+   ],
+   [
+    "Witch Robe",
+    [
+     "#3E25BA"
+    ]
+   ],
+   [
+    "Olive Green",
+    [
+     "#8A8F4A"
+    ]
+   ],
+   [
+    "Stormy Sky",
+    [
+     "#8a979e"
+    ]
+   ],
+   [
+    "Changing Leaves",
+    [
+     "#a80808",
+     "#e06112",
+     "#e0ad12"
+    ]
+   ],
+   [
+    "Underwater",
+    [
+     "#22ab70",
+     "#2751a1",
+     "#102852"
+    ]
+   ],
+   [
+    "Seaweed",
+    [
+     "#485E27",
+     "#415222",
+     "#5A662E",
+     "#485E27",
+     "#54602B",
+     "#5F712B",
+     "#617D26",
+     "#485E27"
+    ]
+   ],
+   [
+    "Midnight",
+    [
+     "#183278"
+    ]
+   ],
+   [
+    "Spruce",
+    [
+     "#24614d"
+    ]
+   ],
+   [
+    "Candy Cane",
+    [
+     "#FFFFFF",
+     "#FF0000"
+    ]
+   ],
+   [
+    "Festival of Lights",
+    [
+     "#1E5BFF",
+     "#FFFFFF"
+    ]
+   ]
+  ],
+  "particles": [
+   "<red>Hearts Particle Effect",
+   "<#5FD3E8>Soul Particle Effect",
+   "<gray>Stone Sneak Particle Effect",
+   "<gold>Crown of Lights Particle Effect",
+   "<#FFC828>New Year 2027 <white>Particle Effect"
+  ],
+  "records": [
+   [
+    1,
+    "Most ancient debris mined",
+    "472"
+   ],
+   [
+    3,
+    "Most netherrack mined",
+    "96,936"
+   ]
+  ],
+  "skin": "https://textures.minecraft.net/texture/9ada10368f653587beac6e97d6f69660792056b687d117fb7da5ef8bd8c18c50"
+ },
+ "dancingfire9": {
+  "uuid": "cf8fc0f7-1cc7-4a3d-bc26-7779a429f59e",
+  "id": 25,
+  "joined": "Sep 13, 2025",
+  "checked": "January 1, 2027",
+  "api": {
+   "playtime": {
+    "name": "dancingfire9",
+    "active_minutes": 25394,
+    "total_minutes": 28363,
+    "afk_minutes": 2968
+   },
+   "diamonds": {
+    "name": "dancingfire9",
+    "total": 1423,
+    "loose": 10,
+    "blocks": 157,
+    "in_shops": 0,
+    "rank": 15,
+    "updated": 1798752306194
+   },
+   "fishing": {
+    "uncommon": 748,
+    "total": 3159,
+    "common": 2023,
+    "legendary": 6,
+    "rare": 287,
+    "junk": 41,
+    "epic": 54
+   },
+   "mining": {
+    "uncommon": 32,
+    "total": 173,
+    "common": 90,
+    "legendary": 1,
+    "rare": 13,
+    "junk": 33,
+    "epic": 4
+   },
+   "stats": {
+    "play_time_minutes": 28363,
+    "deaths": 16,
+    "mob_kills": 31953,
+    "player_kills": 5,
+    "fish_caught": 2882,
+    "blocks_mined": 170400,
+    "items_crafted": 168553,
+    "walked_km": 1309.20238,
+    "jumps": 308720
+   }
+  },
+  "more": {
+   "flown": 156839284,
+   "block": [
+    "Deepslate",
+    24981
+   ],
+   "mob": [
+    "Guardian",
+    19536
+   ]
+  },
+  "colors": [
+   [
+    "Dark Aqua",
+    [
+     "#00AAAA"
+    ]
+   ],
+   [
+    "Light Raspberry",
+    [
+     "#DF4065"
+    ]
+   ],
+   [
+    "Neon Bloom",
+    [
+     "#F725A9"
+    ]
+   ],
+   [
+    "Lavender",
+    [
+     "#B17DDE"
+    ]
+   ],
+   [
+    "Valentine Pink",
+    [
+     "#FF69B4"
+    ]
+   ],
+   [
+    "Argentina",
+    [
+     "#6CACE4",
+     "#FFFFFF",
+     "#6CACE4"
+    ]
+   ],
+   [
+    "Light Nougat",
+    [
+     "#F6D7B3"
+    ]
+   ],
+   [
+    "Witch Robe",
+    [
+     "#3E25BA"
+    ]
+   ],
+   [
+    "Burnt Pumpkin",
+    [
+     "#823207"
+    ]
+   ],
+   [
+    "Jack o' Lantern",
+    [
+     "#000000",
+     "#fc791c"
+    ]
+   ],
+   [
+    "Zombie",
+    [
+     "#643cde",
+     "#69a130"
+    ]
+   ],
+   [
+    "Olive Green",
+    [
+     "#8A8F4A"
+    ]
+   ],
+   [
+    "Stormy Sky",
+    [
+     "#8a979e"
+    ]
+   ],
+   [
+    "Autumn Spectrum",
+    [
+     "#A3A85A",
+     "#8A8F4A",
+     "#E3B04B",
+     "#D9822B",
+     "#C4632F",
+     "#B5452F",
+     "#7A4A2E"
+    ]
+   ],
+   [
+    "Timber",
+    [
+     "#5C4033"
+    ]
+   ],
+   [
+    "Changing Leaves",
+    [
+     "#a80808",
+     "#e06112",
+     "#e0ad12"
+    ]
+   ],
+   [
+    "Coral",
+    [
+     "#f6c9c9",
+     "#f2abf6",
+     "#d291df",
+     "#96cbdf",
+     "#5527ea"
+    ]
+   ],
+   [
+    "Seaweed",
+    [
+     "#485E27",
+     "#415222",
+     "#5A662E",
+     "#485E27",
+     "#54602B",
+     "#5F712B",
+     "#617D26",
+     "#485E27"
+    ]
+   ],
+   [
+    "Clownfish",
+    [
+     "#E56D05",
+     "#E56D05",
+     "#FFFFFF"
+    ]
+   ],
+   [
+    "Denim",
+    [
+     "#00618B"
+    ]
+   ],
+   [
+    "Ultraviolet",
+    [
+     "#C800FF"
+    ]
+   ],
+   [
+    "Spruce",
+    [
+     "#24614d"
+    ]
+   ],
+   [
+    "Candy Cane",
+    [
+     "#FFFFFF",
+     "#FF0000"
+    ]
+   ],
+   [
+    "Festival of Lights",
+    [
+     "#1E5BFF",
+     "#FFFFFF"
+    ]
+   ]
+  ],
+  "particles": [
+   "<white>Snowfall Particle Effect",
+   "<gold>Crown of Lights Particle Effect",
+   "<aqua>Frostbite Aura",
+   "<#FFC828>New Year 2027 <white>Particle Effect"
+  ],
+  "records": [
+   [
+    3,
+    "Most nights slept",
+    "664"
+   ]
+  ],
+  "skin": "https://textures.minecraft.net/texture/b3b43dcc68d57ca5f859f2ad1afde1e307324b5396418f056498ba5e0ac2446a"
+ },
+ "Eli69": {
+  "uuid": "a52655a1-88ff-4df3-af13-2373c5f1959e",
+  "id": 15,
+  "joined": "Sep 13, 2025",
+  "checked": "January 1, 2027",
+  "api": {
+   "playtime": {
+    "name": "Eli69",
+    "active_minutes": 22187,
+    "total_minutes": 23165,
+    "afk_minutes": 977
+   },
+   "diamonds": {
+    "name": "Eli69",
+    "total": 8161,
+    "loose": 7,
+    "blocks": 906,
+    "in_shops": 0,
+    "rank": 4,
+    "updated": 1798803430327
+   },
+   "fishing": {
+    "uncommon": 712,
+    "total": 2818,
+    "common": 1932,
+    "legendary": 2,
+    "rare": 110,
+    "junk": 42,
+    "epic": 20
+   },
+   "mining": {
+    "uncommon": 2226,
+    "total": 9595,
+    "common": 5192,
+    "legendary": 49,
+    "rare": 765,
+    "junk": 1208,
+    "epic": 154
+   },
+   "stats": {
+    "play_time_minutes": 23165,
+    "deaths": 15,
+    "mob_kills": 56486,
+    "player_kills": 7,
+    "fish_caught": 2833,
+    "blocks_mined": 864537,
+    "items_crafted": 84606,
+    "walked_km": 1108.03713,
+    "jumps": 421660
+   }
+  },
+  "more": {
+   "flown": 242907636,
+   "block": [
+    "Deepslate",
+    453982
+   ],
+   "mob": [
+    "Enderman",
+    35633
+   ]
+  },
+  "colors": [
+   [
+    "Safety Yellow",
+    [
+     "#EED202"
+    ]
+   ],
+   [
+    "Lavender",
+    [
+     "#B17DDE"
+    ]
+   ],
+   [
+    "International Orange",
+    [
+     "#FF4F00"
+    ]
+   ],
+   [
+    "Rainbow",
+    []
+   ],
+   [
+    "Witch Robe",
+    [
+     "#3E25BA"
+    ]
+   ],
+   [
+    "Burnt Pumpkin",
+    [
+     "#823207"
+    ]
+   ],
+   [
+    "Jack o' Lantern",
+    [
+     "#000000",
+     "#fc791c"
+    ]
+   ],
+   [
+    "Zombie",
+    [
+     "#643cde",
+     "#69a130"
+    ]
+   ],
+   [
+    "Stormy Sky",
+    [
+     "#8a979e"
+    ]
+   ],
+   [
+    "Changing Leaves",
+    [
+     "#a80808",
+     "#e06112",
+     "#e0ad12"
+    ]
+   ],
+   [
+    "Seaweed",
+    [
+     "#485E27",
+     "#415222",
+     "#5A662E",
+     "#485E27",
+     "#54602B",
+     "#5F712B",
+     "#617D26",
+     "#485E27"
+    ]
+   ],
+   [
+    "Denim",
+    [
+     "#00618B"
+    ]
+   ],
+   [
+    "Midnight",
+    [
+     "#183278"
+    ]
+   ],
+   [
+    "Spruce",
+    [
+     "#24614d"
+    ]
+   ],
+   [
+    "Candy Cane",
+    [
+     "#FFFFFF",
+     "#FF0000"
+    ]
+   ],
+   [
+    "Festival of Lights",
+    [
+     "#1E5BFF",
+     "#FFFFFF"
+    ]
+   ]
+  ],
+  "particles": [
+   "<#5FD3E8>Soul Particle Effect",
+   "<#3054B8>Whirlpool Particle Effect",
+   "<white>Snowfall Particle Effect",
+   "<gray>Stone Sneak Particle Effect",
+   "<gold>Crown of Lights Particle Effect",
+   "<aqua>Frostbite Aura",
+   "<#FFC828>New Year 2027 <white>Particle Effect"
+  ],
+  "records": [
+   [
+    1,
+    "Most mining boxes",
+    "9,595"
+   ],
+   [
+    1,
+    "Most legendary mining boxes",
+    "49"
+   ],
+   [
+    1,
+    "Most bells rung",
+    "16,844"
+   ],
+   [
+    1,
+    "Most deepslate diamond ore mined",
+    "6,717"
+   ],
+   [
+    2,
+    "Most spruce logs chopped",
+    "10,742"
+   ],
+   [
+    2,
+    "Most creepers defeated",
+    "3,446"
+   ],
+   [
+    3,
+    "Most diamonds",
+    "8,161"
+   ],
+   [
+    3,
+    "Most animals bred",
+    "1,516"
+   ],
+   [
+    3,
+    "Most jumps",
+    "421,660"
+   ]
+  ],
+  "skin": "https://textures.minecraft.net/texture/7b2cfe11f914fb499c1df53b839e91756dbbeedacecf4bce507fce6f295351f3"
+ },
+ "ElvenTZ": {
+  "uuid": "9a9f334a-31d7-404b-a3ad-7015e688dd2d",
+  "id": 167,
+  "joined": "Dec 28, 2025",
+  "checked": "January 1, 2027",
+  "api": {
+   "playtime": {
+    "name": "ElvenTZ",
+    "active_minutes": 14131,
+    "total_minutes": 17969,
+    "afk_minutes": 3838
+   },
+   "diamonds": {
+    "name": "ElvenTZ",
+    "total": 64,
+    "loose": 64,
+    "blocks": 0,
+    "in_shops": 0,
+    "rank": 67,
+    "updated": 1798779626293
+   },
+   "fishing": {
+    "uncommon": 50,
+    "total": 256,
+    "common": 171,
+    "legendary": 1,
+    "rare": 9,
+    "junk": 24,
+    "epic": 1
+   },
+   "mining": {
+    "junk": 21,
+    "uncommon": 50,
+    "total": 181,
+    "epic": 1,
+    "common": 96,
+    "rare": 13
+   },
+   "stats": {
+    "play_time_minutes": 17969,
+    "deaths": 53,
+    "mob_kills": 29644,
+    "player_kills": 7,
+    "fish_caught": 225,
+    "blocks_mined": 244660,
+    "items_crafted": 103718,
+    "walked_km": 807.34471,
+    "jumps": 232629
+   }
+  },
+  "more": {
+   "flown": 339540425,
+   "block": [
+    "Stone",
+    45971
+   ],
+   "mob": [
+    "Enderman",
+    14713
+   ]
+  },
+  "colors": [
+   [
+    "Denim",
+    [
+     "#00618B"
+    ]
+   ],
+   [
+    "Spruce",
+    [
+     "#24614d"
+    ]
+   ],
+   [
+    "Festival of Lights",
+    [
+     "#1E5BFF",
+     "#FFFFFF"
+    ]
+   ]
+  ],
+  "particles": [],
+  "records": [],
+  "skin": "https://textures.minecraft.net/texture/a5ef13b09251913286a7a2a15965793b207f9be51df68ba97e8a5a089dfdb434"
+ },
+ "eqtn": {
+  "uuid": "d59edfd6-528e-47d3-8ee3-478862929a14",
+  "id": 244,
+  "joined": "Sep 27, 2026",
+  "checked": "January 1, 2027",
+  "api": {
+   "playtime": {
+    "name": "eqtn",
+    "active_minutes": 20004,
+    "total_minutes": 25964,
+    "afk_minutes": 5959
+   },
+   "diamonds": {
+    "name": "eqtn",
+    "total": 10532,
+    "loose": 29,
+    "blocks": 1167,
+    "in_shops": 0,
+    "rank": 2,
+    "updated": 1798796064938
+   },
+   "fishing": {
+    "uncommon": 598,
+    "total": 2609,
+    "common": 1695,
+    "legendary": 6,
+    "rare": 186,
+    "junk": 92,
+    "epic": 32
+   },
+   "mining": {
+    "uncommon": 381,
+    "total": 1629,
+    "common": 904,
+    "legendary": 3,
+    "rare": 94,
+    "junk": 223,
+    "epic": 24
+   },
+   "stats": {
+    "play_time_minutes": 25964,
+    "deaths": 30,
+    "mob_kills": 48135,
+    "player_kills": 21,
+    "fish_caught": 2718,
+    "blocks_mined": 266860,
+    "items_crafted": 190011,
+    "walked_km": 896.79389,
+    "jumps": 324204
+   }
+  },
+  "more": {
+   "flown": 309102283,
+   "block": [
+    "Deepslate",
+    98061
+   ],
+   "mob": [
+    "Enderman",
+    24953
+   ]
+  },
+  "colors": [
+   [
+    "Valentine Pink",
+    [
+     "#FF69B4"
+    ]
+   ],
+   [
+    "Witch Robe",
+    [
+     "#3E25BA"
+    ]
+   ],
+   [
+    "Changing Leaves",
+    [
+     "#a80808",
+     "#e06112",
+     "#e0ad12"
+    ]
+   ],
+   [
+    "Coral",
+    [
+     "#f6c9c9",
+     "#f2abf6",
+     "#d291df",
+     "#96cbdf",
+     "#5527ea"
+    ]
+   ],
+   [
+    "Seaweed",
+    [
+     "#485E27",
+     "#415222",
+     "#5A662E",
+     "#485E27",
+     "#54602B",
+     "#5F712B",
+     "#617D26",
+     "#485E27"
+    ]
+   ],
+   [
+    "Denim",
+    [
+     "#00618B"
+    ]
+   ],
+   [
+    "Spruce",
+    [
+     "#24614d"
+    ]
+   ],
+   [
+    "Candy Cane",
+    [
+     "#FFFFFF",
+     "#FF0000"
+    ]
+   ],
+   [
+    "Festival of Lights",
+    [
+     "#1E5BFF",
+     "#FFFFFF"
+    ]
+   ],
+   [
+    "Amethyst",
+    [
+     "#9B6FD6",
+     "#FFFFFF",
+     "#F3DBFF",
+     "#FFCBFF"
+    ]
+   ]
+  ],
+  "particles": [
+   "<#5FD3E8>Soul Particle Effect",
+   "<#3054B8>Whirlpool Particle Effect",
+   "<white>Snowfall Particle Effect",
+   "<gray>Stone Sneak Particle Effect",
+   "<gold>Crown of Lights Particle Effect",
+   "<aqua>Frostbite Aura",
+   "<#FFC828>New Year 2027 <white>Particle Effect"
+  ],
+  "records": [
+   [
+    1,
+    "Most diamonds",
+    "10,532"
+   ],
+   [
+    2,
+    "Farthest ridden on a horse",
+    "199 km"
+   ],
+   [
+    3,
+    "Most deepslate diamond ore mined",
+    "5,451"
+   ]
+  ],
+  "skin": "https://textures.minecraft.net/texture/2109b75eff2a65a9b6e75565f58d435d36d9c8a57ad49ecc9105344989399e32"
+ },
+ "JohnIsLucki": {
+  "uuid": "f699b82c-ccea-479c-8488-b9231301a1e3",
+  "id": 249,
+  "joined": "Sep 27, 2026",
+  "checked": "January 1, 2027",
+  "api": {
+   "playtime": {
+    "name": "JohnIsLucki",
+    "active_minutes": 14575,
+    "total_minutes": 22698,
+    "afk_minutes": 8122
+   },
+   "diamonds": {
+    "name": "JohnIsLucki",
+    "total": 1709,
+    "loose": 26,
+    "blocks": 187,
+    "in_shops": 0,
+    "rank": 14,
+    "updated": 1798826441854
+   },
+   "fishing": {
+    "uncommon": 833,
+    "total": 3941,
+    "common": 2557,
+    "legendary": 5,
+    "rare": 311,
+    "junk": 180,
+    "epic": 55
+   },
+   "mining": {
+    "uncommon": 156,
+    "total": 719,
+    "common": 391,
+    "legendary": 1,
+    "rare": 58,
+    "junk": 105,
+    "epic": 8
+   },
+   "stats": {
+    "play_time_minutes": 22694,
+    "deaths": 52,
+    "mob_kills": 88909,
+    "player_kills": 49,
+    "fish_caught": 4617,
+    "blocks_mined": 202762,
+    "items_crafted": 390374,
+    "walked_km": 583.69524,
+    "jumps": 182068
+   }
+  },
+  "more": {
+   "flown": 376212111,
+   "block": [
+    "Deepslate",
+    43496
+   ],
+   "mob": [
+    "Enderman",
+    24751
+   ]
+  },
+  "colors": [
+   [
+    "Light Nougat",
+    [
+     "#F6D7B3"
+    ]
+   ],
+   [
+    "Rainbow",
+    []
+   ],
+   [
+    "Witch Robe",
+    [
+     "#3E25BA"
+    ]
+   ],
+   [
+    "Burnt Pumpkin",
+    [
+     "#823207"
+    ]
+   ],
+   [
+    "Jack o' Lantern",
+    [
+     "#000000",
+     "#fc791c"
+    ]
+   ],
+   [
+    "Zombie",
+    [
+     "#643cde",
+     "#69a130"
+    ]
+   ],
+   [
+    "Stormy Sky",
+    [
+     "#8a979e"
+    ]
+   ],
+   [
+    "Changing Leaves",
+    [
+     "#a80808",
+     "#e06112",
+     "#e0ad12"
+    ]
+   ],
+   [
+    "Seaweed",
+    [
+     "#485E27",
+     "#415222",
+     "#5A662E",
+     "#485E27",
+     "#54602B",
+     "#5F712B",
+     "#617D26",
+     "#485E27"
+    ]
+   ],
+   [
+    "Midnight",
+    [
+     "#183278"
+    ]
+   ],
+   [
+    "Spruce",
+    [
+     "#24614d"
+    ]
+   ],
+   [
+    "Candy Cane",
+    [
+     "#FFFFFF",
+     "#FF0000"
+    ]
+   ]
+  ],
+  "particles": [
+   "<#5FD3E8>Soul Particle Effect",
+   "<white>Snowfall Particle Effect",
+   "<aqua>Frostbite Aura"
+  ],
+  "records": [
+   [
+    1,
+    "Farthest ridden on a horse",
+    "235 km"
+   ],
+   [
+    1,
+    "Most raids won",
+    "826"
+   ],
+   [
+    3,
+    "Most mobs defeated",
+    "88,909"
+   ]
+  ],
+  "skin": "https://textures.minecraft.net/texture/11e923ed448de17392b9fe08319da42cfbd9fd42834fad8e934a2f1226530a25"
+ },
+ "JonnyBallgame": {
+  "uuid": "e41edd14-9b0e-4501-a0c5-7fda64d2b2f3",
+  "id": 26,
+  "joined": "Sep 14, 2025",
+  "checked": "January 1, 2027",
+  "api": {
+   "playtime": {
+    "name": "JonnyBallgame",
+    "active_minutes": 24857,
+    "total_minutes": 30388,
+    "afk_minutes": 5530
+   },
+   "diamonds": {
+    "name": "JonnyBallgame",
+    "total": 758,
+    "loose": 11,
+    "blocks": 83,
+    "in_shops": 0,
+    "rank": 19,
+    "updated": 1798623276814
+   },
+   "fishing": {
+    "junk": 4,
+    "uncommon": 2,
+    "total": 14,
+    "common": 7,
+    "rare": 1
+   },
+   "mining": {
+    "uncommon": 363,
+    "total": 1648,
+    "common": 912,
+    "legendary": 3,
+    "rare": 113,
+    "junk": 240,
+    "epic": 17
+   },
+   "stats": {
+    "play_time_minutes": 30388,
+    "deaths": 103,
+    "mob_kills": 32626,
+    "player_kills": 0,
+    "fish_caught": 32,
+    "blocks_mined": 646755,
+    "items_crafted": 251824,
+    "walked_km": 1580.68847,
+    "jumps": 427821
+   }
+  },
+  "more": {
+   "flown": 168542966,
+   "block": [
+    "Stone",
+    93337
+   ],
+   "mob": [
+    "Enderman",
+    14312
+   ]
+  },
+  "colors": [
+   [
+    "Safety Yellow",
+    [
+     "#EED202"
+    ]
+   ],
+   [
+    "Neon Bloom",
+    [
+     "#F725A9"
+    ]
+   ],
+   [
+    "Cornflower Blue",
+    [
+     "#6495ED"
+    ]
+   ],
+   [
+    "Cursed Energy",
+    [
+     "#38C7F2"
+    ]
+   ],
+   [
+    "Light Green Apple",
+    [
+     "#BAFFC2"
+    ]
+   ],
+   [
+    "Redstone Red",
+    [
+     "#FF0000"
+    ]
+   ],
+   [
+    "Valentine Pink",
+    [
+     "#FF69B4"
+    ]
+   ],
+   [
+    "Argentina",
+    [
+     "#6CACE4",
+     "#FFFFFF",
+     "#6CACE4"
+    ]
+   ],
+   [
+    "England",
+    [
+     "#FFFFFF",
+     "#CE1124",
+     "#FFFFFF"
+    ]
+   ],
+   [
+    "France",
+    [
+     "#000091",
+     "#FFFFFF",
+     "#E1000F"
+    ]
+   ],
+   [
+    "Spain",
+    [
+     "#AA151B",
+     "#F1BF00",
+     "#AA151B"
+    ]
+   ],
+   [
+    "Light Nougat",
+    [
+     "#F6D7B3"
+    ]
+   ],
+   [
+    "Rainbow",
+    []
+   ],
+   [
+    "Classic Red",
+    [
+     "#FF5555"
+    ]
+   ],
+   [
+    "Witch Robe",
+    [
+     "#3E25BA"
+    ]
+   ],
+   [
+    "Burnt Pumpkin",
+    [
+     "#823207"
+    ]
+   ],
+   [
+    "Jack o' Lantern",
+    [
+     "#000000",
+     "#fc791c"
+    ]
+   ],
+   [
+    "Zombie",
+    [
+     "#643cde",
+     "#69a130"
+    ]
+   ],
+   [
+    "Olive Green",
+    [
+     "#8A8F4A"
+    ]
+   ],
+   [
+    "Stormy Sky",
+    [
+     "#8a979e"
+    ]
+   ],
+   [
+    "Autumn Spectrum",
+    [
+     "#A3A85A",
+     "#8A8F4A",
+     "#E3B04B",
+     "#D9822B",
+     "#C4632F",
+     "#B5452F",
+     "#7A4A2E"
+    ]
+   ],
+   [
+    "Timber",
+    [
+     "#5C4033"
+    ]
+   ],
+   [
+    "Changing Leaves",
+    [
+     "#a80808",
+     "#e06112",
+     "#e0ad12"
+    ]
+   ],
+   [
+    "Coral",
+    [
+     "#f6c9c9",
+     "#f2abf6",
+     "#d291df",
+     "#96cbdf",
+     "#5527ea"
+    ]
+   ],
+   [
+    "Seaweed",
+    [
+     "#485E27",
+     "#415222",
+     "#5A662E",
+     "#485E27",
+     "#54602B",
+     "#5F712B",
+     "#617D26",
+     "#485E27"
+    ]
+   ],
+   [
+    "Clownfish",
+    [
+     "#E56D05",
+     "#E56D05",
+     "#FFFFFF"
+    ]
+   ],
+   [
+    "Ink Sac",
+    [
+     "#223B4D",
+     "#385265",
+     "#122737",
+     "#223B4D",
+     "#122737",
+     "#223B4D",
+     "#385265",
+     "#122737"
+    ]
+   ],
+   [
+    "Denim",
+    [
+     "#00618B"
+    ]
+   ],
+   [
+    "Ultraviolet",
+    [
+     "#C800FF"
+    ]
+   ],
+   [
+    "Midnight",
+    [
+     "#183278"
+    ]
+   ],
+   [
+    "Spruce",
+    [
+     "#24614d"
+    ]
+   ],
+   [
+    "Candy Cane",
+    [
+     "#FFFFFF",
+     "#FF0000"
+    ]
+   ],
+   [
+    "Festival of Lights",
+    [
+     "#1E5BFF",
+     "#FFFFFF"
+    ]
+   ]
+  ],
+  "particles": [
+   "<red>Hearts Particle Effect",
+   "<#5FD3E8>Soul Particle Effect",
+   "<#3054B8>Whirlpool Particle Effect",
+   "<white>Snowfall Particle Effect",
+   "<gray>Stone Sneak Particle Effect",
+   "<gold>Crown of Lights Particle Effect",
+   "<aqua>Frostbite Aura",
+   "<#FFC828>New Year 2027 <white>Particle Effect"
+  ],
+  "records": [
+   [
+    2,
+    "Most jumps",
+    "427,821"
+   ],
+   [
+    3,
+    "Most cake eaten",
+    "27 slices"
+   ],
+   [
+    3,
+    "Most oak logs chopped",
+    "3,410"
+   ]
+  ],
+  "skin": "https://textures.minecraft.net/texture/492fe4e56642e71f86660fae6a271a494388acbaea2c4bca19e3693867781852"
+ },
+ "Louis_CoolSorta": {
+  "uuid": "4cb30650-cc9e-4d3c-a348-268f5523493d",
+  "id": 215,
+  "joined": "Jun 3, 2026",
+  "checked": "January 1, 2027",
+  "api": {
+   "playtime": {
+    "name": "Louis_CoolSorta",
+    "active_minutes": 14268,
+    "total_minutes": 28442,
+    "afk_minutes": 14173
+   },
+   "diamonds": {
+    "name": "Louis_CoolSorta",
+    "total": 79,
+    "loose": 79,
+    "blocks": 0,
+    "in_shops": 0,
+    "rank": 60,
+    "updated": 1798760403098
+   },
+   "fishing": {
+    "uncommon": 951,
+    "total": 4078,
+    "common": 2676,
+    "legendary": 4,
+    "rare": 296,
+    "junk": 96,
+    "epic": 55
+   },
+   "mining": {
+    "junk": 77,
+    "uncommon": 107,
+    "total": 460,
+    "epic": 7,
+    "common": 229,
+    "rare": 40
+   },
+   "stats": {
+    "play_time_minutes": 28442,
+    "deaths": 323,
+    "mob_kills": 36548,
+    "player_kills": 32,
+    "fish_caught": 4341,
+    "blocks_mined": 181055,
+    "items_crafted": 87415,
+    "walked_km": 552.79415,
+    "jumps": 203286
+   }
+  },
+  "more": {
+   "flown": 396098568,
+   "block": [
+    "Stone",
+    55772
+   ],
+   "mob": [
+    "Enderman",
+    22343
+   ]
+  },
+  "colors": [],
+  "particles": [
+   "<#5FD3E8>Soul Particle Effect"
+  ],
+  "records": [
+   [
+    2,
+    "Most raids won",
+    "116"
+   ],
+   [
+    3,
+    "Farthest ridden on a horse",
+    "195 km"
+   ]
+  ],
+  "skin": "https://textures.minecraft.net/texture/d04f3d0e3f4a333c7d950df05e99dff2371baf319e4dc132b50de0978ee59591"
+ },
+ "roboman00": {
+  "uuid": "16f7b797-d5de-4d3c-b134-02efc94b9165",
+  "id": 10,
+  "joined": "Sep 13, 2025",
+  "checked": "January 1, 2027",
+  "api": {
+   "playtime": {
+    "name": "roboman00",
+    "active_minutes": 33691,
+    "total_minutes": 35094,
+    "afk_minutes": 1403
+   },
+   "diamonds": {
+    "name": "roboman00",
+    "total": 114,
+    "loose": 114,
+    "blocks": 0,
+    "in_shops": 0,
+    "rank": 52,
+    "updated": 1798521068976
+   },
+   "fishing": {
+    "junk": 7,
+    "uncommon": 177,
+    "total": 727,
+    "epic": 13,
+    "common": 466,
+    "rare": 64
+   },
+   "mining": {
+    "junk": 4,
+    "uncommon": 6,
+    "total": 32,
+    "common": 19,
+    "rare": 3
+   },
+   "stats": {
+    "play_time_minutes": 35094,
+    "deaths": 113,
+    "mob_kills": 42413,
+    "player_kills": 4,
+    "fish_caught": 791,
+    "blocks_mined": 367011,
+    "items_crafted": 104270,
+    "walked_km": 1846.24322,
+    "jumps": 287265
+   }
+  },
+  "more": {
+   "flown": 277123677,
+   "block": [
+    "Netherrack",
+    192291
+   ],
+   "mob": [
+    "Enderman",
+    13117
+   ]
+  },
+  "colors": [
+   [
+    "Cornflower Blue",
+    [
+     "#6495ED"
+    ]
+   ],
+   [
+    "Light Orange",
+    [
+     "#F9AC62"
+    ]
+   ],
+   [
+    "Valentine Pink",
+    [
+     "#FF69B4"
+    ]
+   ],
+   [
+    "Argentina",
+    [
+     "#6CACE4",
+     "#FFFFFF",
+     "#6CACE4"
+    ]
+   ],
+   [
+    "England",
+    [
+     "#FFFFFF",
+     "#CE1124",
+     "#FFFFFF"
+    ]
+   ],
+   [
+    "France",
+    [
+     "#000091",
+     "#FFFFFF",
+     "#E1000F"
+    ]
+   ],
+   [
+    "Spain",
+    [
+     "#AA151B",
+     "#F1BF00",
+     "#AA151B"
+    ]
+   ],
+   [
+    "Rainbow",
+    []
+   ],
+   [
+    "Witch Robe",
+    [
+     "#3E25BA"
+    ]
+   ],
+   [
+    "Burnt Pumpkin",
+    [
+     "#823207"
+    ]
+   ],
+   [
+    "Autumn Spectrum",
+    [
+     "#A3A85A",
+     "#8A8F4A",
+     "#E3B04B",
+     "#D9822B",
+     "#C4632F",
+     "#B5452F",
+     "#7A4A2E"
+    ]
+   ],
+   [
+    "Ultraviolet",
+    [
+     "#C800FF"
+    ]
+   ],
+   [
+    "Spruce",
+    [
+     "#24614d"
+    ]
+   ],
+   [
+    "Candy Cane",
+    [
+     "#FFFFFF",
+     "#FF0000"
+    ]
+   ],
+   [
+    "Festival of Lights",
+    [
+     "#1E5BFF",
+     "#FFFFFF"
+    ]
+   ]
+  ],
+  "particles": [
+   "<red>Hearts Particle Effect",
+   "<#5FD3E8>Soul Particle Effect",
+   "<white>Snowfall Particle Effect",
+   "<gold>Crown of Lights Particle Effect",
+   "<aqua>Frostbite Aura",
+   "<#FFC828>New Year 2027 <white>Particle Effect"
+  ],
+  "records": [
+   [
+    1,
+    "Most netherrack mined",
+    "192,291"
+   ],
+   [
+    2,
+    "Farthest walked without sprinting",
+    "1,118 km"
+   ],
+   [
+    3,
+    "Most hours played",
+    "584 hours"
+   ]
+  ],
+  "skin": "https://textures.minecraft.net/texture/2e96b483ab5d84cd8564dab077c1e148a74cb67a27a0ceeeeb6c916e7b52f211"
+ },
+ "SirGappo": {
+  "uuid": "a832e1bf-33b6-4156-87b7-0eec390a7432",
+  "id": 3,
+  "joined": "Sep 13, 2025",
+  "checked": "January 1, 2027",
+  "api": {
+   "playtime": {
+    "name": "SirGappo",
+    "active_minutes": 13803,
+    "total_minutes": 31148,
+    "afk_minutes": 17345
+   },
+   "diamonds": {
+    "name": "SirGappo",
+    "total": 283,
+    "loose": 166,
+    "blocks": 13,
+    "in_shops": 0,
+    "rank": 42,
+    "updated": 1798782165241
+   },
+   "fishing": {
+    "uncommon": 986,
+    "total": 4130,
+    "common": 2599,
+    "legendary": 8,
+    "rare": 367,
+    "junk": 106,
+    "epic": 64
+   },
+   "mining": {
+    "uncommon": 412,
+    "total": 1821,
+    "common": 969,
+    "legendary": 5,
+    "rare": 136,
+    "junk": 273,
+    "epic": 26
+   },
+   "stats": {
+    "play_time_minutes": 31148,
+    "deaths": 281,
+    "mob_kills": 309643,
+    "player_kills": 34,
+    "fish_caught": 3646,
+    "blocks_mined": 505135,
+    "items_crafted": 424643,
+    "walked_km": 767.34924,
+    "jumps": 351785
+   }
+  },
+  "more": {
+   "flown": 420205872,
+   "block": [
+    "Stone",
+    111783
+   ],
+   "mob": [
+    "Zombified piglin",
+    237113
+   ]
+  },
+  "colors": [
+   [
+    "Dark Aqua",
+    [
+     "#00AAAA"
+    ]
+   ],
+   [
+    "Light Raspberry",
+    [
+     "#DF4065"
+    ]
+   ],
+   [
+    "Safety Yellow",
+    [
+     "#EED202"
+    ]
+   ],
+   [
+    "Neon Bloom",
+    [
+     "#F725A9"
+    ]
+   ],
+   [
+    "Lavender",
+    [
+     "#B17DDE"
+    ]
+   ],
+   [
+    "Light Green Apple",
+    [
+     "#BAFFC2"
+    ]
+   ],
+   [
+    "Redstone Red",
+    [
+     "#FF0000"
+    ]
+   ],
+   [
+    "Valentine Pink",
+    [
+     "#FF69B4"
+    ]
+   ],
+   [
+    "Argentina",
+    [
+     "#6CACE4",
+     "#FFFFFF",
+     "#6CACE4"
+    ]
+   ],
+   [
+    "England",
+    [
+     "#FFFFFF",
+     "#CE1124",
+     "#FFFFFF"
+    ]
+   ],
+   [
+    "France",
+    [
+     "#000091",
+     "#FFFFFF",
+     "#E1000F"
+    ]
+   ],
+   [
+    "Spain",
+    [
+     "#AA151B",
+     "#F1BF00",
+     "#AA151B"
+    ]
+   ],
+   [
+    "Light Nougat",
+    [
+     "#F6D7B3"
+    ]
+   ],
+   [
+    "Rainbow",
+    []
+   ],
+   [
+    "Classic Red",
+    [
+     "#FF5555"
+    ]
+   ],
+   [
+    "Dark Red",
+    [
+     "#2A0000"
+    ]
+   ],
+   [
+    "Witch Robe",
+    [
+     "#3E25BA"
+    ]
+   ],
+   [
+    "Jack o' Lantern",
+    [
+     "#000000",
+     "#fc791c"
+    ]
+   ],
+   [
+    "Zombie",
+    [
+     "#643cde",
+     "#69a130"
+    ]
+   ],
+   [
+    "Olive Green",
+    [
+     "#8A8F4A"
+    ]
+   ],
+   [
+    "Stormy Sky",
+    [
+     "#8a979e"
+    ]
+   ],
+   [
+    "Autumn Spectrum",
+    [
+     "#A3A85A",
+     "#8A8F4A",
+     "#E3B04B",
+     "#D9822B",
+     "#C4632F",
+     "#B5452F",
+     "#7A4A2E"
+    ]
+   ],
+   [
+    "Timber",
+    [
+     "#5C4033"
+    ]
+   ],
+   [
+    "Changing Leaves",
+    [
+     "#a80808",
+     "#e06112",
+     "#e0ad12"
+    ]
+   ],
+   [
+    "Coral",
+    [
+     "#f6c9c9",
+     "#f2abf6",
+     "#d291df",
+     "#96cbdf",
+     "#5527ea"
+    ]
+   ],
+   [
+    "Seaweed",
+    [
+     "#485E27",
+     "#415222",
+     "#5A662E",
+     "#485E27",
+     "#54602B",
+     "#5F712B",
+     "#617D26",
+     "#485E27"
+    ]
+   ],
+   [
+    "Denim",
+    [
+     "#00618B"
+    ]
+   ],
+   [
+    "Ultraviolet",
+    [
+     "#C800FF"
+    ]
+   ],
+   [
+    "Midnight",
+    [
+     "#183278"
+    ]
+   ],
+   [
+    "Spruce",
+    [
+     "#24614d"
+    ]
+   ],
+   [
+    "Candy Cane",
+    [
+     "#FFFFFF",
+     "#FF0000"
+    ]
+   ],
+   [
+    "Festival of Lights",
+    [
+     "#1E5BFF",
+     "#FFFFFF"
+    ]
+   ]
+  ],
+  "particles": [
+   "<red>Hearts Particle Effect",
+   "<#3054B8>Whirlpool Particle Effect",
+   "<white>Snowfall Particle Effect",
+   "<gold>Crown of Lights Particle Effect",
+   "<#FFC828>New Year 2027 <white>Particle Effect"
+  ],
+  "records": [
+   [
+    1,
+    "Most mobs defeated",
+    "309,643"
+   ],
+   [
+    1,
+    "Most creepers defeated",
+    "13,452"
+   ],
+   [
+    2,
+    "Most villager trades",
+    "70,165"
+   ],
+   [
+    2,
+    "Most bells rung",
+    "7,816"
+   ],
+   [
+    3,
+    "Farthest flown with an elytra",
+    "4,202 km"
+   ],
+   [
+    3,
+    "Most items enchanted",
+    "402"
+   ],
+   [
+    3,
+    "Most ancient debris mined",
+    "276"
+   ]
+  ],
+  "skin": "https://textures.minecraft.net/texture/c4f7a1ee23b66b04916a8578062761429f7c127e69a3625a3b4e13406a6c43dd"
+ },
+ "SSRX": {
+  "uuid": "919d6bbb-e5bd-4210-89c9-70ff8183f970",
+  "id": 416,
+  "joined": "Nov 11, 2026",
+  "checked": "January 1, 2027",
+  "api": {
+   "playtime": {
+    "name": "SSRX",
+    "active_minutes": 22844,
+    "total_minutes": 24701,
+    "afk_minutes": 1857
+   },
+   "diamonds": {
+    "name": "SSRX",
+    "total": 666,
+    "loose": 90,
+    "blocks": 64,
+    "in_shops": 0,
+    "rank": 22,
+    "updated": 1798804473224
+   },
+   "fishing": {
+    "uncommon": 12622,
+    "total": 52343,
+    "common": 32463,
+    "legendary": 95,
+    "rare": 5422,
+    "junk": 824,
+    "epic": 917
+   },
+   "mining": {
+    "uncommon": 1118,
+    "total": 5107,
+    "common": 2807,
+    "legendary": 18,
+    "rare": 395,
+    "junk": 696,
+    "epic": 73
+   },
+   "stats": {
+    "play_time_minutes": 24461,
+    "deaths": 49,
+    "mob_kills": 12328,
+    "player_kills": 2,
+    "fish_caught": 43536,
+    "blocks_mined": 441568,
+    "items_crafted": 20327,
+    "walked_km": 618.64252,
+    "jumps": 88015
+   }
+  },
+  "more": {
+   "flown": 114985655,
+   "block": [
+    "Deepslate",
+    275228
+   ],
+   "mob": [
+    "Enderman",
+    9889
+   ]
+  },
+  "colors": [
+   [
+    "Lavender",
+    [
+     "#B17DDE"
+    ]
+   ],
+   [
+    "Valentine Pink",
+    [
+     "#FF69B4"
+    ]
+   ],
+   [
+    "Argentina",
+    [
+     "#6CACE4",
+     "#FFFFFF",
+     "#6CACE4"
+    ]
+   ],
+   [
+    "Light Nougat",
+    [
+     "#F6D7B3"
+    ]
+   ],
+   [
+    "Classic Red",
+    [
+     "#FF5555"
+    ]
+   ],
+   [
+    "Burnt Pumpkin",
+    [
+     "#823207"
+    ]
+   ],
+   [
+    "Zombie",
+    [
+     "#643cde",
+     "#69a130"
+    ]
+   ],
+   [
+    "Olive Green",
+    [
+     "#8A8F4A"
+    ]
+   ],
+   [
+    "Stormy Sky",
+    [
+     "#8a979e"
+    ]
+   ],
+   [
+    "Autumn Spectrum",
+    [
+     "#A3A85A",
+     "#8A8F4A",
+     "#E3B04B",
+     "#D9822B",
+     "#C4632F",
+     "#B5452F",
+     "#7A4A2E"
+    ]
+   ],
+   [
+    "Changing Leaves",
+    [
+     "#a80808",
+     "#e06112",
+     "#e0ad12"
+    ]
+   ],
+   [
+    "Coral",
+    [
+     "#f6c9c9",
+     "#f2abf6",
+     "#d291df",
+     "#96cbdf",
+     "#5527ea"
+    ]
+   ],
+   [
+    "Seaweed",
+    [
+     "#485E27",
+     "#415222",
+     "#5A662E",
+     "#485E27",
+     "#54602B",
+     "#5F712B",
+     "#617D26",
+     "#485E27"
+    ]
+   ],
+   [
+    "Clownfish",
+    [
+     "#E56D05",
+     "#E56D05",
+     "#FFFFFF"
+    ]
+   ],
+   [
+    "Ink Sac",
+    [
+     "#223B4D",
+     "#385265",
+     "#122737",
+     "#223B4D",
+     "#122737",
+     "#223B4D",
+     "#385265",
+     "#122737"
+    ]
+   ],
+   [
+    "Denim",
+    [
+     "#00618B"
+    ]
+   ],
+   [
+    "Ultraviolet",
+    [
+     "#C800FF"
+    ]
+   ],
+   [
+    "Midnight",
+    [
+     "#183278"
+    ]
+   ],
+   [
+    "Spruce",
+    [
+     "#24614d"
+    ]
+   ],
+   [
+    "Candy Cane",
+    [
+     "#FFFFFF",
+     "#FF0000"
+    ]
+   ],
+   [
+    "Festival of Lights",
+    [
+     "#1E5BFF",
+     "#FFFFFF"
+    ]
+   ]
+  ],
+  "particles": [
+   "<red>Hearts Particle Effect",
+   "<#5FD3E8>Soul Particle Effect",
+   "<#3054B8>Whirlpool Particle Effect",
+   "<white>Snowfall Particle Effect",
+   "<gray>Stone Sneak Particle Effect",
+   "<aqua>Diamond Soles Particle Effect",
+   "<gold>Crown of Lights Particle Effect",
+   "<aqua>Frostbite Aura",
+   "<#FFC828>New Year 2027 <white>Particle Effect"
+  ],
+  "records": [
+   [
+    1,
+    "Most fishing finds",
+    "52,343"
+   ],
+   [
+    1,
+    "Most legendary fishing finds",
+    "95"
+   ],
+   [
+    3,
+    "Most legendary mining boxes",
+    "18"
+   ]
+  ],
+  "skin": "https://textures.minecraft.net/texture/25bd5b43219797abd54a76307b9b4c6b67eb179dbc44f96c3c4391736c17c83b"
+ },
+ "UghElise": {
+  "uuid": "f0e015d5-8274-4588-b5e1-c9341167b0e5",
+  "id": 43,
+  "joined": "Oct 8, 2025",
+  "checked": "January 1, 2027",
+  "api": {
+   "playtime": {
+    "name": "UghElise",
+    "active_minutes": 21939,
+    "total_minutes": 24790,
+    "afk_minutes": 2850
+   },
+   "diamonds": {
+    "name": "UghElise",
+    "total": 871,
+    "loose": 7,
+    "blocks": 96,
+    "in_shops": 0,
+    "rank": 17,
+    "updated": 1798801210282
+   },
+   "fishing": {
+    "uncommon": 272,
+    "total": 1095,
+    "common": 668,
+    "legendary": 2,
+    "rare": 121,
+    "junk": 15,
+    "epic": 17
+   },
+   "mining": {
+    "uncommon": 677,
+    "total": 2863,
+    "common": 1530,
+    "legendary": 7,
+    "rare": 236,
+    "junk": 361,
+    "epic": 52
+   },
+   "stats": {
+    "play_time_minutes": 24790,
+    "deaths": 5,
+    "mob_kills": 27578,
+    "player_kills": 1,
+    "fish_caught": 906,
+    "blocks_mined": 824715,
+    "items_crafted": 212753,
+    "walked_km": 1096.04806,
+    "jumps": 337150
+   }
+  },
+  "more": {
+   "flown": 156700875,
+   "block": [
+    "Stone",
+    411288
+   ],
+   "mob": [
+    "Enderman",
+    17449
+   ]
+  },
+  "colors": [
+   [
+    "Cursed Energy",
+    [
+     "#38C7F2"
+    ]
+   ],
+   [
+    "Valentine Pink",
+    [
+     "#FF69B4"
+    ]
+   ],
+   [
+    "Argentina",
+    [
+     "#6CACE4",
+     "#FFFFFF",
+     "#6CACE4"
+    ]
+   ],
+   [
+    "Zombie",
+    [
+     "#643cde",
+     "#69a130"
+    ]
+   ],
+   [
+    "Autumn Spectrum",
+    [
+     "#A3A85A",
+     "#8A8F4A",
+     "#E3B04B",
+     "#D9822B",
+     "#C4632F",
+     "#B5452F",
+     "#7A4A2E"
+    ]
+   ],
+   [
+    "Seaweed",
+    [
+     "#485E27",
+     "#415222",
+     "#5A662E",
+     "#485E27",
+     "#54602B",
+     "#5F712B",
+     "#617D26",
+     "#485E27"
+    ]
+   ],
+   [
+    "Ultraviolet",
+    [
+     "#C800FF"
+    ]
+   ],
+   [
+    "Midnight",
+    [
+     "#183278"
+    ]
+   ],
+   [
+    "Spruce",
+    [
+     "#24614d"
+    ]
+   ],
+   [
+    "Candy Cane",
+    [
+     "#FFFFFF",
+     "#FF0000"
+    ]
+   ],
+   [
+    "Festival of Lights",
+    [
+     "#1E5BFF",
+     "#FFFFFF"
+    ]
+   ],
+   [
+    "Amethyst",
+    [
+     "#9B6FD6",
+     "#FFFFFF",
+     "#F3DBFF",
+     "#FFCBFF"
+    ]
+   ]
+  ],
+  "particles": [
+   "<red>Hearts Particle Effect",
+   "<white>Snowfall Particle Effect",
+   "<gold>Crown of Lights Particle Effect",
+   "<aqua>Frostbite Aura",
+   "<#FFC828>New Year 2027 <white>Particle Effect"
+  ],
+  "records": [
+   [
+    1,
+    "Farthest on a happy ghast",
+    "1,933 km"
+   ],
+   [
+    1,
+    "Most stone mined",
+    "411,288"
+   ]
+  ],
+  "skin": "https://textures.minecraft.net/texture/2837ce9a8726bfd2560f54e280c81233b28895c87d3edd4bad54ade06dc09397"
+ },
+ "Willbobbob": {
+  "uuid": "6d3902d3-f161-429c-beda-75fa20884ba0",
+  "id": 2,
+  "joined": "Sep 13, 2025",
+  "checked": "January 1, 2027",
+  "api": {
+   "playtime": {
+    "name": "Willbobbob",
+    "active_minutes": 44699,
+    "total_minutes": 50512,
+    "afk_minutes": 5813
+   },
+   "diamonds": {
+    "name": "Willbobbob",
+    "total": 501,
+    "loose": 42,
+    "blocks": 51,
+    "in_shops": 0,
+    "rank": 33,
+    "updated": 1798816473629
+   },
+   "fishing": {
+    "uncommon": 928,
+    "total": 4025,
+    "common": 2566,
+    "legendary": 5,
+    "rare": 379,
+    "junk": 82,
+    "epic": 65
+   },
+   "mining": {
+    "uncommon": 527,
+    "total": 2217,
+    "common": 1179,
+    "legendary": 7,
+    "rare": 176,
+    "junk": 294,
+    "epic": 32
+   },
+   "stats": {
+    "play_time_minutes": 50512,
+    "deaths": 70,
+    "mob_kills": 70554,
+    "player_kills": 14,
+    "fish_caught": 3503,
+    "blocks_mined": 702836,
+    "items_crafted": 220872,
+    "walked_km": 2116.1472,
+    "jumps": 698521
+   }
+  },
+  "more": {
+   "flown": 528740484,
+   "block": [
+    "Stone",
+    131539
+   ],
+   "mob": [
+    "Enderman",
+    35961
+   ]
+  },
+  "colors": [
+   [
+    "Dark Aqua",
+    [
+     "#00AAAA"
+    ]
+   ],
+   [
+    "Valentine Pink",
+    [
+     "#FF69B4"
+    ]
+   ],
+   [
+    "England",
+    [
+     "#FFFFFF",
+     "#CE1124",
+     "#FFFFFF"
+    ]
+   ],
+   [
+    "France",
+    [
+     "#000091",
+     "#FFFFFF",
+     "#E1000F"
+    ]
+   ],
+   [
+    "Spain",
+    [
+     "#AA151B",
+     "#F1BF00",
+     "#AA151B"
+    ]
+   ],
+   [
+    "Light Nougat",
+    [
+     "#F6D7B3"
+    ]
+   ],
+   [
+    "Witch Robe",
+    [
+     "#3E25BA"
+    ]
+   ],
+   [
+    "Burnt Pumpkin",
+    [
+     "#823207"
+    ]
+   ],
+   [
+    "Zombie",
+    [
+     "#643cde",
+     "#69a130"
+    ]
+   ],
+   [
+    "Olive Green",
+    [
+     "#8A8F4A"
+    ]
+   ],
+   [
+    "Stormy Sky",
+    [
+     "#8a979e"
+    ]
+   ],
+   [
+    "Autumn Spectrum",
+    [
+     "#A3A85A",
+     "#8A8F4A",
+     "#E3B04B",
+     "#D9822B",
+     "#C4632F",
+     "#B5452F",
+     "#7A4A2E"
+    ]
+   ],
+   [
+    "Timber",
+    [
+     "#5C4033"
+    ]
+   ],
+   [
+    "Changing Leaves",
+    [
+     "#a80808",
+     "#e06112",
+     "#e0ad12"
+    ]
+   ],
+   [
+    "Seaweed",
+    [
+     "#485E27",
+     "#415222",
+     "#5A662E",
+     "#485E27",
+     "#54602B",
+     "#5F712B",
+     "#617D26",
+     "#485E27"
+    ]
+   ],
+   [
+    "Clownfish",
+    [
+     "#E56D05",
+     "#E56D05",
+     "#FFFFFF"
+    ]
+   ],
+   [
+    "Ink Sac",
+    [
+     "#223B4D",
+     "#385265",
+     "#122737",
+     "#223B4D",
+     "#122737",
+     "#223B4D",
+     "#385265",
+     "#122737"
+    ]
+   ],
+   [
+    "Denim",
+    [
+     "#00618B"
+    ]
+   ],
+   [
+    "Ultraviolet",
+    [
+     "#C800FF"
+    ]
+   ],
+   [
+    "Midnight",
+    [
+     "#183278"
+    ]
+   ],
+   [
+    "Spruce",
+    [
+     "#24614d"
+    ]
+   ],
+   [
+    "Candy Cane",
+    [
+     "#FFFFFF",
+     "#FF0000"
+    ]
+   ],
+   [
+    "Festival of Lights",
+    [
+     "#1E5BFF",
+     "#FFFFFF"
+    ]
+   ],
+   [
+    "Amethyst",
+    [
+     "#9B6FD6",
+     "#FFFFFF",
+     "#F3DBFF",
+     "#FFCBFF"
+    ]
+   ]
+  ],
+  "particles": [
+   "<red>Hearts Particle Effect",
+   "<#3054B8>Whirlpool Particle Effect",
+   "<white>Snowfall Particle Effect",
+   "<gray>Stone Sneak Particle Effect",
+   "<aqua>Diamond Soles Particle Effect",
+   "<gold>Crown of Lights Particle Effect",
+   "<aqua>Frostbite Aura",
+   "<#FFC828>New Year 2027 <white>Particle Effect"
+  ],
+  "records": [
+   [
+    1,
+    "Most hours played",
+    "841 hours"
+   ],
+   [
+    1,
+    "Most animals bred",
+    "3,334"
+   ],
+   [
+    1,
+    "Most jumps",
+    "698,521"
+   ],
+   [
+    1,
+    "Most items enchanted",
+    "596"
+   ],
+   [
+    1,
+    "Most shulker boxes opened",
+    "38,420"
+   ],
+   [
+    1,
+    "Most spruce logs chopped",
+    "12,152"
+   ],
+   [
+    1,
+    "Most withers defeated",
+    "49"
+   ],
+   [
+    2,
+    "Farthest flown with an elytra",
+    "5,287 km"
+   ],
+   [
+    3,
+    "Farthest walked without sprinting",
+    "1,097 km"
+   ]
+  ],
+  "skin": "https://textures.minecraft.net/texture/8ff3a8ebb6f74362fedc141357731b7a83c844237f47e806780b4b7a44bcc664"
+ },
+ "winxyz": {
+  "uuid": "03080fb7-e26d-416a-8a8d-752364086726",
+  "id": 34,
+  "joined": "Sep 27, 2025",
+  "checked": "January 1, 2027",
+  "api": {
+   "playtime": {
+    "name": "winxyz",
+    "active_minutes": 21889,
+    "total_minutes": 22771,
+    "afk_minutes": 882
+   },
+   "diamonds": {
+    "name": "winxyz",
+    "total": 588,
+    "loose": 12,
+    "blocks": 64,
+    "in_shops": 0,
+    "rank": 28,
+    "updated": 1796022195151
+   },
+   "fishing": {
+    "junk": 1,
+    "uncommon": 2,
+    "total": 14,
+    "common": 11
+   },
+   "mining": null,
+   "stats": {
+    "play_time_minutes": 22771,
+    "deaths": 88,
+    "mob_kills": 19419,
+    "player_kills": 1,
+    "fish_caught": 21,
+    "blocks_mined": 101469,
+    "items_crafted": 94773,
+    "walked_km": 1206.23852,
+    "jumps": 142552
+   }
+  },
+  "more": {
+   "flown": 85300190,
+   "block": [
+    "Netherrack",
+    13729
+   ],
+   "mob": [
+    "Enderman",
+    11106
+   ]
+  },
+  "colors": [
+   [
+    "Dark Red",
+    [
+     "#2A0000"
+    ]
+   ],
+   [
+    "Zombie",
+    [
+     "#643cde",
+     "#69a130"
+    ]
+   ],
+   [
+    "Autumn Spectrum",
+    [
+     "#A3A85A",
+     "#8A8F4A",
+     "#E3B04B",
+     "#D9822B",
+     "#C4632F",
+     "#B5452F",
+     "#7A4A2E"
+    ]
+   ],
+   [
+    "Seaweed",
+    [
+     "#485E27",
+     "#415222",
+     "#5A662E",
+     "#485E27",
+     "#54602B",
+     "#5F712B",
+     "#617D26",
+     "#485E27"
+    ]
+   ]
+  ],
+  "particles": [],
+  "records": [
+   [
+    1,
+    "Most nights slept",
+    "732"
+   ],
+   [
+    2,
+    "Farthest by boat",
+    "190 km"
+   ]
+  ],
+  "skin": "https://textures.minecraft.net/texture/eba5f241644dbe1832e26c13553da6e5b8a3147edf31c1c1da04c55e69e7b066"
+ },
+ "wllybilly": {
+  "uuid": "1ff804d1-25c7-4b6f-abeb-dfec391979ad",
+  "id": 210,
+  "joined": "Apr 12, 2026",
+  "checked": "January 1, 2027",
+  "api": {
+   "playtime": {
+    "name": "wllybilly",
+    "active_minutes": 32367,
+    "total_minutes": 39979,
+    "afk_minutes": 7612
+   },
+   "diamonds": {
+    "name": "wllybilly",
+    "total": 20,
+    "loose": 20,
+    "blocks": 0,
+    "in_shops": 0,
+    "rank": 113,
+    "updated": 1798789709458
+   },
+   "fishing": {
+    "uncommon": 493,
+    "total": 2187,
+    "common": 1405,
+    "legendary": 1,
+    "rare": 172,
+    "junk": 89,
+    "epic": 27
+   },
+   "mining": {
+    "uncommon": 93,
+    "total": 365,
+    "common": 188,
+    "legendary": 1,
+    "rare": 26,
+    "junk": 54,
+    "epic": 3
+   },
+   "stats": {
+    "play_time_minutes": 39979,
+    "deaths": 143,
+    "mob_kills": 45102,
+    "player_kills": 12,
+    "fish_caught": 2092,
+    "blocks_mined": 429247,
+    "items_crafted": 333057,
+    "walked_km": 1525.6671,
+    "jumps": 276709
+   }
+  },
+  "more": {
+   "flown": 584838302,
+   "block": [
+    "Stone",
+    161963
+   ],
+   "mob": [
+    "Enderman",
+    15688
+   ]
+  },
+  "colors": [
+   [
+    "Valentine Pink",
+    [
+     "#FF69B4"
+    ]
+   ],
+   [
+    "Light Nougat",
+    [
+     "#F6D7B3"
+    ]
+   ],
+   [
+    "Witch Robe",
+    [
+     "#3E25BA"
+    ]
+   ],
+   [
+    "Burnt Pumpkin",
+    [
+     "#823207"
+    ]
+   ],
+   [
+    "Zombie",
+    [
+     "#643cde",
+     "#69a130"
+    ]
+   ],
+   [
+    "Stormy Sky",
+    [
+     "#8a979e"
+    ]
+   ],
+   [
+    "Changing Leaves",
+    [
+     "#a80808",
+     "#e06112",
+     "#e0ad12"
+    ]
+   ],
+   [
+    "Seaweed",
+    [
+     "#485E27",
+     "#415222",
+     "#5A662E",
+     "#485E27",
+     "#54602B",
+     "#5F712B",
+     "#617D26",
+     "#485E27"
+    ]
+   ],
+   [
+    "Denim",
+    [
+     "#00618B"
+    ]
+   ],
+   [
+    "Ultraviolet",
+    [
+     "#C800FF"
+    ]
+   ],
+   [
+    "Midnight",
+    [
+     "#183278"
+    ]
+   ],
+   [
+    "Spruce",
+    [
+     "#24614d"
+    ]
+   ],
+   [
+    "Candy Cane",
+    [
+     "#FFFFFF",
+     "#FF0000"
+    ]
+   ],
+   [
+    "Festival of Lights",
+    [
+     "#1E5BFF",
+     "#FFFFFF"
+    ]
+   ]
+  ],
+  "particles": [
+   "<#5FD3E8>Soul Particle Effect",
+   "<white>Snowfall Particle Effect",
+   "<gold>Crown of Lights Particle Effect",
+   "<aqua>Frostbite Aura"
+  ],
+  "records": [
+   [
+    1,
+    "Farthest flown with an elytra",
+    "5,848 km"
+   ],
+   [
+    2,
+    "Most hours played",
+    "666 hours"
+   ],
+   [
+    2,
+    "Most shulker boxes opened",
+    "25,071"
+   ],
+   [
+    3,
+    "Most raids won",
+    "36"
+   ],
+   [
+    3,
+    "Most withers defeated",
+    "7"
+   ]
+  ],
+  "skin": "https://textures.minecraft.net/texture/724c893de14d00a280269f8aff46093054aaaff02a9c18f4da184546027c0212"
+ },
+ "xinabox": {
+  "uuid": "935e160c-0a9d-49e5-a1ef-2ccd1d54ff7d",
+  "id": 1,
+  "joined": "Sep 13, 2025",
+  "checked": "January 1, 2027",
+  "api": {
+   "playtime": {
+    "name": "xinabox",
+    "active_minutes": 25550,
+    "total_minutes": 31100,
+    "afk_minutes": 5550
+   },
+   "diamonds": {
+    "name": "xinabox",
+    "total": 714,
+    "loose": 138,
+    "blocks": 64,
+    "in_shops": 0,
+    "rank": 20,
+    "updated": 1798499241160
+   },
+   "fishing": {
+    "uncommon": 273,
+    "total": 1156,
+    "common": 722,
+    "legendary": 1,
+    "rare": 108,
+    "junk": 24,
+    "epic": 28
+   },
+   "mining": {
+    "uncommon": 313,
+    "total": 1459,
+    "common": 812,
+    "legendary": 6,
+    "rare": 120,
+    "junk": 187,
+    "epic": 21
+   },
+   "stats": {
+    "play_time_minutes": 31100,
+    "deaths": 109,
+    "mob_kills": 38351,
+    "player_kills": 43,
+    "fish_caught": 1083,
+    "blocks_mined": 383369,
+    "items_crafted": 121007,
+    "walked_km": 1282.89338,
+    "jumps": 376643
+   }
+  },
+  "more": {
+   "flown": 233884710,
+   "block": [
+    "Deepslate",
+    69070
+   ],
+   "mob": [
+    "Enderman",
+    17863
+   ]
+  },
+  "colors": [
+   [
+    "Dark Aqua",
+    [
+     "#00AAAA"
+    ]
+   ],
+   [
+    "Cornflower Blue",
+    [
+     "#6495ED"
+    ]
+   ],
+   [
+    "International Orange",
+    [
+     "#FF4F00"
+    ]
+   ],
+   [
+    "Valentine Pink",
+    [
+     "#FF69B4"
+    ]
+   ],
+   [
+    "Argentina",
+    [
+     "#6CACE4",
+     "#FFFFFF",
+     "#6CACE4"
+    ]
+   ],
+   [
+    "England",
+    [
+     "#FFFFFF",
+     "#CE1124",
+     "#FFFFFF"
+    ]
+   ],
+   [
+    "France",
+    [
+     "#000091",
+     "#FFFFFF",
+     "#E1000F"
+    ]
+   ],
+   [
+    "Spain",
+    [
+     "#AA151B",
+     "#F1BF00",
+     "#AA151B"
+    ]
+   ],
+   [
+    "Rainbow",
+    []
+   ],
+   [
+    "Classic Red",
+    [
+     "#FF5555"
+    ]
+   ],
+   [
+    "Witch Robe",
+    [
+     "#3E25BA"
+    ]
+   ],
+   [
+    "Zombie",
+    [
+     "#643cde",
+     "#69a130"
+    ]
+   ],
+   [
+    "Olive Green",
+    [
+     "#8A8F4A"
+    ]
+   ],
+   [
+    "Stormy Sky",
+    [
+     "#8a979e"
+    ]
+   ],
+   [
+    "Autumn Spectrum",
+    [
+     "#A3A85A",
+     "#8A8F4A",
+     "#E3B04B",
+     "#D9822B",
+     "#C4632F",
+     "#B5452F",
+     "#7A4A2E"
+    ]
+   ],
+   [
+    "Timber",
+    [
+     "#5C4033"
+    ]
+   ],
+   [
+    "Seaweed",
+    [
+     "#485E27",
+     "#415222",
+     "#5A662E",
+     "#485E27",
+     "#54602B",
+     "#5F712B",
+     "#617D26",
+     "#485E27"
+    ]
+   ],
+   [
+    "Denim",
+    [
+     "#00618B"
+    ]
+   ],
+   [
+    "Spruce",
+    [
+     "#24614d"
+    ]
+   ],
+   [
+    "Candy Cane",
+    [
+     "#FFFFFF",
+     "#FF0000"
+    ]
+   ],
+   [
+    "Festival of Lights",
+    [
+     "#1E5BFF",
+     "#FFFFFF"
+    ]
+   ]
+  ],
+  "particles": [
+   "<red>Hearts Particle Effect",
+   "<white>Snowfall Particle Effect",
+   "<gold>Crown of Lights Particle Effect",
+   "<aqua>Frostbite Aura",
+   "<#FFC828>New Year 2027 <white>Particle Effect"
+  ],
+  "records": [
+   [
+    2,
+    "Most oak logs chopped",
+    "4,450"
+   ]
+  ],
+  "skin": "https://textures.minecraft.net/texture/cc57108b5af02d056b7295ba63d6f0cb2dedd0674a62e1fd764573b0b935bb2"
+ }
+}

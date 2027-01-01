@@ -6,8 +6,9 @@ xinabox SMP opened on September 13, 2025 as a four-hour Saturday session for a g
 
 - **Sep 13:** The server opens on Minecraft 1.21.8. 24 players are on at once on day one.
 - **Sep 26:** The server starts staying up all week, with a 4-hour playtime limit.
-- **Sep 27:** The first weekly challenge: most skeletons killed. jon wins a stack of XP bottles.
+- **Sep 27:** The first weekly challenge: most skeletons killed. JonnyBallgame wins a stack of XP bottles.
 - **Oct 4:** Update to 1.21.9, the copper update. That week's challenge is using copper tools.
+- **Oct 8:** The first game opens at roboman00's casino in the Nether.
 - **Oct 12:** Players can grow the world border. One diamond in the chest at spawn adds one block. By the end of October the world is about 1,000 blocks wide.
 - **Nov 8:** The Ender Dragon is beaten in a group fight.
 - **Nov 18:** The server opens to the public for the first time. The whitelist comes back two days later.
@@ -23,7 +24,7 @@ xinabox SMP opened on September 13, 2025 as a four-hour Saturday session for a g
 - **Jan 14:** The first name colors go on sale at spawn.
 - **Jan 21:** Series 2 name colors are drawn by lottery: Cornflower Blue, Lavender and Neon Bloom.
 - **Jan 22:** A player starts the first server wiki.
-- **Feb 4:** Alvii opens a bank.
+- **Feb 4:** Alvii_ opens a bank.
 - **Feb 10–17:** Valentine's event. Mobs drop hearts, and players spend 438 of them in the Saint Valentine shop.
 - **Feb 21:** Series 3 name colors are drawn. Players voted for the choices: Light Green Apple, Cursed Energy, Light Orange, Redstone Red and International Orange. The casino closes until April.
 
@@ -33,7 +34,7 @@ xinabox SMP opened on September 13, 2025 as a four-hour Saturday session for a g
 - **Jul 1:** Update to Minecraft 26.2.
 - **July:** World Cup event. 70 soccer balls are hidden around the map, and players trade them for team name colors and uniforms.
 - **Aug 4–6:** Players hunt for the missing dragon egg.
-- **Aug 10–17:** jon's Seaside Parkour contest. SirGappo, CaptainGZMan and Fie are the first three to finish in under 8 seconds.
+- **Aug 10–17:** JonnyBallgame's Seaside Parkour contest. SirGappo, CaptainGZMan and Fie are the first three to finish in under 8 seconds.
 
 ## Fall 2026: the server takes off
 
@@ -43,7 +44,7 @@ xinabox SMP opened on September 13, 2025 as a four-hour Saturday session for a g
 - **Oct 2:** The [food bank](food-bank.md) starts giving rewards for donations.
 - **Oct 10:** The outer End is reset, so there are new end cities to find.
 - **Oct 11:** `/shop` arrives, so you can search every [shop](shops.md).
-- **Oct 15:** Alvii opens the new courthouse.
+- **Oct 15:** Alvii_ opens the new courthouse.
 - **Oct 16:** Halloween event begins. Mobs drop pumpkins to trade for prizes, and a giant pumpkin appears at the colosseum the next day.
 - **Oct 16:** The horse racing league runs its first races. CaptainGZMan wins race 1.
 - **Oct 17:** 30 players are online for a trial at the new courthouse.

@@ -9,3 +9,17 @@ The pages are plain Markdown files in `docs/`. Item lists come from `data/`.
 - **Add an event:** in `docs/events.md`, copy an event and change its `{{event:first day:last day}}` line, like `{{event:2026-12-01:2026-12-31}}`. The timeline and "Right now" update by themselves.
 
 `{{fishing-tiers}}`, `{{gear:mining}}` and similar lines are filled in from `data/`.
+
+## Player pages
+
+To add a player, make `docs/player-<name>.md` (small letters, and `-` instead of `_`) with these lines:
+
+    # TheirName
+
+    {{player:TheirName}}
+
+    ## On the server
+
+    - Something they did.
+
+The skin, numbers, records and cosmetics fill in by themselves when the wiki publishes, and the player shows up on the Players page. Keep it friendly: no bans, accusations or real-life details.

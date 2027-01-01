@@ -55,3 +55,18 @@ if (now) {
   if (on.length) now.append(list(on, last)); else now.firstChild.textContent = 'No events are running today.';
   if (soon.length) now.append(title('Coming up'), list(soon, e => ': starts ' + (left(e.dataset.from) === 1 ? 'tomorrow' : show(e.dataset.from))));
 }
+
+// Player pages: swap in today's numbers from the server. If it doesn't answer, the ones from the last build stay
+const card = document.querySelector('.player');
+if (card) {
+  const n = x => Math.floor(x || 0).toLocaleString('en-US');
+  const put = (k, v) => { const e = card.querySelector(`[data-stat="${k}"]`); if (e) e.textContent = v; };
+  fetch('https://api.xinabox.net/players/' + encodeURIComponent(card.dataset.player)).then(r => r.ok ? r.json() : null).then(p => {
+    if (!p) return;
+    if (p.playtime) { put('hours', n(p.playtime.total_minutes / 60)); put('active', n(p.playtime.active_minutes / 60)); }
+    if (p.diamonds) put('diamonds', n(p.diamonds.total));
+    for (const k of ['fishing', 'mining']) if (p[k]) { put(k, n(p[k].total)); put(k + '-legendary', n(p[k].legendary)); }
+    if (p.stats) { put('deaths', n(p.stats.deaths)); put('blocks', n(p.stats.blocks_mined)); put('mobs', n(p.stats.mob_kills)); put('walked', n(p.stats.walked_km) + ' km'); }
+    if (p.online) { const o = document.createElement('div'), t = document.createElement('dt'), d = document.createElement('dd'); t.textContent = 'Right now'; d.textContent = 'Online'; d.className = 'online'; o.append(t, d); card.querySelector('dl').prepend(o); }
+  }).catch(() => {});
+}

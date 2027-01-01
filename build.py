@@ -48,6 +48,52 @@ def fill(name):
         return table(['Name', 'From', 'Released'], [[dot(c) + esc(c['name']), esc(c['from']), esc(c['released'])] for c in DATA[kind] if c['kind'] == arg], 'cosmetics')
     raise KeyError(name)
 
+# ---------- players: {{player:Name}} at the top of docs/player-<name>.md, {{players}} for the list. Numbers and skins come from players.py ----------
+PLAYERS = DATA.get('players', {})
+num = lambda n: f'{n or 0:,.0f}'
+def player_rows(p):
+    a, m = p['api'], p['more']; t, d, f, b, s = (a.get(k) or {} for k in ('playtime', 'diamonds', 'fishing', 'mining', 'stats'))
+    return [('id', 'Player ID', f'#{p["id"]}'), ('joined', 'Joined', p['joined']),
+            ('hours', 'Hours played', num(t.get('total_minutes', 0) // 60)), ('active', 'Hours active', num(t.get('active_minutes', 0) // 60)),
+            ('diamonds', 'Diamonds', num(d.get('total'))), ('deaths', 'Deaths', num(s.get('deaths'))),
+            ('fishing', 'Fishing finds', num(f.get('total'))), ('fishing-legendary', 'Legendary fish finds', num(f.get('legendary'))),
+            ('mining', 'Mining boxes', num(b.get('total'))), ('mining-legendary', 'Legendary boxes', num(b.get('legendary'))),
+            ('blocks', 'Blocks mined', num(s.get('blocks_mined'))), ('mobs', 'Mobs defeated', num(s.get('mob_kills'))),
+            ('walked', 'Walked', num(s.get('walked_km')) + ' km'), ('flown', 'Flown', num(m['flown'] / 100000) + ' km')] \
+         + [(k, label, f'{esc(m[k][0])} <small>({num(m[k][1])})</small>') for k, label in (('block', 'Most mined block'), ('mob', 'Most defeated mob')) if m.get(k)]
+def player_box(name):
+    p = PLAYERS.get(name)
+    if not p:
+        print(f'note: no numbers for {name} yet, run players.py'); return ''
+    rows = ''.join(f'<div><dt>{l}</dt><dd data-stat="{k}">{v}</dd></div>' for k, l, v in player_rows(p))
+    box = f'<div class="player" data-player="{esc(name)}"><img src="players/{slug(name)}.png" alt="{esc(name)}\'s Minecraft skin" width="170"><dl>{rows}</dl></div>'
+    return box
+def player_end(name):
+    p, box = PLAYERS.get(name) or {}, ''
+    medal = {1: '1st', 2: '2nd', 3: '3rd'}
+    if p.get('records'):
+        box += '<h2 id="server-records">Server records</h2><ul class="records">' + ''.join(f'<li><span class="place p{n}">{medal[n]}</span><span>{esc(l)}</span><strong>{esc(v)}</strong></li>' for n, l, v in p['records']) + '</ul>'
+    if p.get('colors') or p.get('particles'):
+        dot = lambda cs: f'<span class="dot" style="background:{cs[0] if len(cs) == 1 else "linear-gradient(90deg," + ",".join(cs) + ")"}"></span>' if cs else ''
+        box += '<h2 id="cosmetics">Cosmetics</h2><ul class="chips">' + ''.join(f'<li>{dot(c)}{esc(n)}</li>' for n, c in p.get('colors', [])) + ''.join(f'<li>{esc(n)} particle</li>' for n in p.get('particles', [])) + f'</ul><p><small>Records and cosmetics were last checked {p["checked"]}.</small></p>'
+    return box
+def player_list():
+    hours = lambda p: (p['api'].get('playtime') or {}).get('total_minutes', 0) // 60
+    return '<ul class="players">' + ''.join(f'<li><a href="player-{slug(n)}.html"><img src="players/{slug(n)}-head.png" alt="" width="48" height="48"><span><strong>{esc(n)}</strong><small>#{p["id"]} · {num(hours(p))} hours</small></span></a></li>'
+        for n, p in sorted(PLAYERS.items(), key=lambda x: -hours(x[1])) if (ROOT / f'docs/player-{slug(n)}.md').exists()) + '</ul>'
+def link_players(page, body):
+    """Turns player names on other pages into links to their page."""
+    names = {n: f'player-{slug(n)}' for n in PLAYERS if (ROOT / f'docs/player-{slug(n)}.md').exists() and f'player-{slug(n)}' != page}
+    if not names or page == 'players': return body
+    find = re.compile(r'(?<![\w@/.-])(' + '|'.join(map(re.escape, sorted(names, key=len, reverse=True))) + r')(?![\w-]|\.\w)')
+    out, skip = [], 0
+    for part in re.split(r'(<[^>]+>)', body):
+        if re.match(r'<(a|code|pre|h1|h2|h3)\b', part): skip += 1
+        elif re.match(r'</(a|code|pre|h1|h2|h3)>', part): skip -= 1
+        elif not part.startswith('<') and not skip: part = find.sub(lambda m: f'<a href="{names[m[1]]}.html">{m[1]}</a>', part)
+        out.append(part)
+    return ''.join(out)
+
 # ---------- events: {{event:first day:last day}} or {{event:first day:last day:text to show instead}} under a ### heading ----------
 def days(a, b):
     f = lambda d, y=True: f'{d:%b} {d.day}' + (f', {d.year}' if y else '')
@@ -60,7 +106,7 @@ def event_list(events):
 
 # ---------- a whole page ----------
 def render(md):
-    events = []
+    events, who = [], None
     out, heads, lines, i = [], [], md.replace('\r', '').split('\n'), 0
     special = re.compile(r'(#{1,3} |[-*] |\d+\. |\||```|> |\{\{)')
     while i < len(lines):
@@ -82,6 +128,8 @@ def render(md):
             events.append({'from': a, 'until': b, 'when': m[3] or days(a, b), 'name': heads[-1][2], 'id': heads[-1][1]})
             out.append(f'<p class="event" {event_attrs(events[-1])}><span class="when">{esc(events[-1]["when"])}</span></p>')
         elif l.strip() in ('{{events-now}}', '{{events-list}}'): out.append('\0' + l.strip()); i += 1
+        elif m := re.fullmatch(r'\{\{player:(\w+)\}\}\s*', l): out.append(player_box(m[1])); who = m[1]; i += 1
+        elif l.strip() == '{{players}}': out.append(player_list()); i += 1
         elif m := re.fullmatch(r'\{\{([a-z:-]+)\}\}\s*', l): out.append(fill(m[1])); i += 1
         elif l.startswith('|'):
             rows = []
@@ -101,6 +149,7 @@ def render(md):
             p = [l]; i += 1
             while i < len(lines) and lines[i].strip() and not special.match(lines[i]): p.append(lines[i]); i += 1
             out.append(f'<p>{inline(" ".join(p))}</p>')
+    if who: out.append(player_end(who)); heads += [(2, a, b) for a, b in re.findall(r'<h2 id="([^"]+)">([^<]+)</h2>', out[-1])]
     # wiki.js fills this in from the dates, so it's right on the day someone reads it
     now = '<div id="events-now"><p>See the dates in the timeline below.</p></div>'
     out = [now if o == '\0{{events-now}}' else event_list(events) if o == '\0{{events-list}}' else o for o in out]
@@ -109,10 +158,11 @@ def render(md):
 def main():
     order = [p for _, ps in CONF['nav'] for p in ps]
     files = {p.stem: p.read_text(encoding='utf8') for p in (ROOT / 'docs').glob('*.md')}
-    for p in set(order) ^ set(files): problems.append(f'{p}: in only one of nav and docs/')
+    for p in set(order) ^ {f for f in files if not f.startswith('player-')}: problems.append(f'{p}: in only one of nav and docs/')
     title = {k: re.search(r'^# (.+)', v, re.M)[1] for k, v in files.items()}
     label = lambda p: 'Home' if p == 'index' else title[p]
     pages = {k: render(v) for k, v in files.items()}
+    pages = {k: (('<p class="crumb"><a href="players.html">All players</a></p>' if k.startswith('player-') else '') + link_players(k, b), h) for k, (b, h) in pages.items()}
     for k, (body, _) in pages.items():
         for page, anchor in re.findall(r'href="([a-z0-9-]+)\.html(?:#([^"]+))?"', body):
             if page not in pages: problems.append(f'{k}: no page {page}')
@@ -124,7 +174,7 @@ def main():
     text = lambda h: html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', h))).strip()
     index = []
     for k, (body, heads) in pages.items():
-        nav = ''.join(f'<h2>{esc(g)}</h2><ul>' + ''.join(f'<li><a href="{p}.html"{" aria-current=page" if p == k else ""}>{esc(label(p))}</a></li>' for p in ps) + '</ul>' for g, ps in CONF['nav'])
+        nav = ''.join(f'<h2>{esc(g)}</h2><ul>' + ''.join(f'<li><a href="{p}.html"{" aria-current=page" if p == k or p == "players" and k.startswith("player-") else ""}>{esc(label(p))}</a></li>' for p in ps) + '</ul>' for g, ps in CONF['nav'])
         toc = [h for h in heads if h[0] == 2]
         toc = '<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul>' + ''.join(f'<li><a href="#{s}">{esc(t)}</a></li>' for _, s, t in toc) + '</ul></nav>' if len(toc) > 2 else ''
         edit = f'<a href="https://github.com/{CONF["repo"]}/edit/{CONF["branch"]}/docs/{k}.md">Edit this page</a>' if CONF['repo'] else ''

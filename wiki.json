@@ -4,7 +4,7 @@
   "branch": "main",
   "suggest": "https://discord.gg/wHyBsxANgS",
   "nav": [
-    ["Start here", ["index", "getting-started", "membership", "rules", "faq", "history"]],
+    ["Start here", ["index", "getting-started", "membership", "rules", "faq", "history", "players"]],
     ["Things to do", ["fishing", "whirlpools", "mining", "pets", "bosses", "badges", "events"]],
     ["Items", ["gear", "cosmetics", "rarity"]],
     ["Economy", ["shops", "food-bank", "voting"]],

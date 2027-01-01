@@ -16,9 +16,13 @@ Every event the server has had, newest first: when it ran, how it worked and wha
 
 {{event:2027-01-09:2027-01-23}}
 
-**How it works:** a two-week building competition run by the mods. The rules are in Discord.
+**How it works:** a two-week solo building competition run by the mods. The theme is any air build, like a hot air balloon, a small plane or a floating island. Sign up with the form in Discord announcements.
 
-**What players get:** first place wins the Rainbow name color.
+- Keep it within 30 blocks wide, long and tall. Bigger isn't better.
+- Builds are judged on color, detail, function and how many different blocks they use.
+- It has to be your own work: no help from other players, and no copied or pre-made builds.
+
+**What players get:** first place wins the Rainbow name color. Second place wins 16 diamond blocks.
 
 ## 2026
 
@@ -162,9 +166,9 @@ Mobs also had a tiny chance to drop a Creeper Pumpkin. Only 29 dropped.
 
 {{event:2026-08-10:2026-08-17}}
 
-**How it worked:** jon built a parkour course in Seaside City. The first three players to finish in under 8 seconds and send a video won.
+**How it worked:** JonnyBallgame built a parkour course in Seaside City. The first three players to finish in under 8 seconds and send a video won.
 
-**What players got:** $50 each from jon, for SirGappo, CaptainGZMan and Fie.
+**What players got:** $50 each from JonnyBallgame, for SirGappo, CaptainGZMan and Fie.
 
 ### World Cup 2026
 
@@ -228,7 +232,7 @@ Mobs also had a tiny chance to drop a Creeper Pumpkin. Only 29 dropped.
 
 **How it worked:** when the server was only open for a few hours a week, some sessions had a challenge.
 
-- **September 27:** kill the most skeletons. jon won a stack of XP bottles.
+- **September 27:** kill the most skeletons. JonnyBallgame won a stack of XP bottles.
 - **October 4:** use copper tools the most, for a stack of copper blocks.
 
 Something missing or wrong? Tell us in Discord.
