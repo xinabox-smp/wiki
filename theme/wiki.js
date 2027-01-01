@@ -1,3 +1,10 @@
+// An old or nearly right address, like /player-eli69.html or /player/Louis_CoolSorta: go to the real one
+if (document.getElementById('missing')) {
+  const real = location.pathname.replace(/\.html$/, '').toLowerCase().replace(/^\/players?[-\/](?=.)/, '/player/').split('/').map(x => x.replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')).filter(Boolean).join('/');
+  const to = '/' + (real === 'player' ? 'players' : real === 'index' ? '' : real);
+  if (to !== location.pathname) location.replace(to + location.hash);
+}
+
 const $ = id => document.getElementById(id), q = $('q'), box = $('results'), menu = $('menu');
 menu.onclick = () => menu.setAttribute('aria-expanded', document.body.classList.toggle('open'));
 q.oninput = () => {

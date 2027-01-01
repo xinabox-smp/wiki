@@ -1,4 +1,4 @@
-"""Builds the wiki into site/. Needs only Python, nothing to install.   python build.py"""
+"""Builds the wiki into site/. Needs only Python, nothing to install.   python build.py   (python build.py look: also opens it in your browser)"""
 import hashlib, html, json, re, shutil, sys
 from datetime import date
 from pathlib import Path
@@ -66,7 +66,7 @@ def player_box(name):
     if not p:
         print(f'note: no numbers for {name} yet, run players.py'); return ''
     rows = ''.join(f'<div><dt>{l}</dt><dd data-stat="{k}">{v}</dd></div>' for k, l, v in player_rows(p))
-    box = f'<div class="player" data-player="{esc(name)}"><img src="players/{slug(name)}.png" alt="{esc(name)}\'s Minecraft skin" width="170"><dl>{rows}</dl></div>'
+    box = f'<div class="player" data-player="{esc(name)}"><img src="skins/{slug(name)}.png" alt="{esc(name)}\'s Minecraft skin" width="170"><dl>{rows}</dl></div>'
     return box
 def player_end(name):
     p, box = PLAYERS.get(name) or {}, ''
@@ -79,7 +79,7 @@ def player_end(name):
     return box
 def player_list():
     hours = lambda p: (p['api'].get('playtime') or {}).get('total_minutes', 0) // 60
-    return '<ul class="players">' + ''.join(f'<li><a href="player-{slug(n)}.html"><img src="players/{slug(n)}-head.png" alt="" width="48" height="48"><span><strong>{esc(n)}</strong><small>#{p["id"]} · {num(hours(p))} hours</small></span></a></li>'
+    return '<ul class="players">' + ''.join(f'<li><a href="player-{slug(n)}.html"><img src="skins/{slug(n)}-head.png" alt="" width="48" height="48"><span><strong>{esc(n)}</strong><small>#{p["id"]} · {num(hours(p))} hours</small></span></a></li>'
         for n, p in sorted(PLAYERS.items(), key=lambda x: -hours(x[1])) if (ROOT / f'docs/player-{slug(n)}.md').exists()) + '</ul>'
 def link_players(page, body):
     """Turns player names on other pages into links to their page."""
@@ -155,6 +155,12 @@ def render(md):
     out = [now if o == '\0{{events-now}}' else event_list(events) if o == '\0{{events-list}}' else o for o in out]
     return '\n'.join(out), heads
 
+# ---------- addresses: fishing.html is at /fishing, player-eli69.html at /player/eli69 ----------
+def address(page): return '/' if page == 'index' else '/' + re.sub(r'^player-', 'player/', page)
+def clean_links(h):
+    h = re.sub(r'href="([a-z0-9-]+)\.html(#[^"]*)?"', lambda m: f'href="{address(m[1])}{m[2] or ""}"', h)
+    return re.sub(r'(href|src)="((?:skins/|style\.css|wiki\.js|search-index\.js)[^"]*)"', r'\1="/\2"', h)
+
 def main():
     order = [p for _, ps in CONF['nav'] for p in ps]
     files = {p.stem: p.read_text(encoding='utf8') for p in (ROOT / 'docs').glob('*.md')}
@@ -184,13 +190,32 @@ def main():
         (OUT / f'{k}.html').write_text(page, encoding='utf8', newline='\n')
         for n, part in enumerate(re.split(r'(?=<h2 id=)', body)):
             m = re.match(r'<h2 id="([^"]+)">(.*?)</h2>', part)
-            index.append({'u': f'{k}.html' + (f'#{m[1]}' if m else ''), 'p': label(k), 'h': text(m[2]) if m else '', 't': text(part[m.end():] if m else re.sub(r'<h1.*?</h1>', '', part))})
+            index.append({'u': address(k) + (f'#{m[1]}' if m else ''), 'p': label(k), 'h': text(m[2]) if m else '', 't': text(part[m.end():] if m else re.sub(r'<h1.*?</h1>', '', part))})
     (OUT / 'search-index.js').write_text('window.SEARCH=' + json.dumps(index, ensure_ascii=False).replace('</', '<\\/'), encoding='utf8')
     (OUT / '.nojekyll').write_text('')
     # a new ?v= whenever one of these changes, so nobody's browser mixes an old one with a new page
+    missing = shell
+    for a, b in {'TITLE': f'Page not found - {esc(CONF["name"])}', 'NAME': esc(CONF['name']), 'NAV': nav.replace(' aria-current=page', ''), 'TOC': '', 'EDIT': '', 'SUGGEST': esc(CONF['suggest']),
+                 'BODY': '<h1 id="missing">Page not found</h1><p>There is no page here. Try the search, or go to the <a href="index.html">home page</a>.</p>'}.items(): missing = missing.replace(f'%{a}%', b)
+    (OUT / '404.html').write_text(missing, encoding='utf8', newline='\n')
     for f in OUT.glob('*.html'):
-        page = f.read_text(encoding='utf8')
-        for a in ('style.css', 'wiki.js', 'search-index.js'): page = page.replace(f'"{a}"', f'"{a}?v={hashlib.md5((OUT / a).read_bytes()).hexdigest()[:8]}"')
-        f.write_text(page, encoding='utf8', newline='\n')
+        page = clean_links(f.read_text(encoding='utf8'))
+        for a in ('style.css', 'wiki.js', 'search-index.js'): page = page.replace(f'"/{a}"', f'"/{a}?v={hashlib.md5((OUT / a).read_bytes()).hexdigest()[:8]}"')
+        to = OUT / (address(f.stem)[1:] + '.html') if f.stem.startswith('player-') else f
+        to.parent.mkdir(exist_ok=True); to.write_text(page, encoding='utf8', newline='\n')
+        if to != f: f.unlink()
     print(f'Built {len(pages)} pages into {OUT}')
 main()
+if 'look' in sys.argv:
+    import http.server, webbrowser
+    class Look(http.server.SimpleHTTPRequestHandler):
+        def __init__(self, *a): super().__init__(*a, directory=str(OUT))
+        def translate_path(self, path):
+            p = super().translate_path(path)
+            return p if Path(p).is_file() or self.path.split('?')[0] == '/' or not Path(p + '.html').is_file() else p + '.html'
+        def send_error(self, code, *a):
+            if code != 404: return super().send_error(code, *a)
+            self.send_response(404); self.send_header('Content-Type', 'text/html; charset=utf-8'); self.end_headers(); self.wfile.write((OUT / '404.html').read_bytes())
+    print('http://127.0.0.1:8380   (Ctrl+C to stop)')
+    if 'quiet' not in sys.argv: webbrowser.open('http://127.0.0.1:8380')
+    http.server.ThreadingHTTPServer(('127.0.0.1', 8380), Look).serve_forever()

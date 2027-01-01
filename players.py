@@ -7,7 +7,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 from PIL import Image, ImageDraw
 ROOT = Path(__file__).parent
-FILE, PICS = ROOT / 'data/players.json', ROOT / 'theme/players'
+FILE, PICS = ROOT / 'data/players.json', ROOT / 'theme/skins'
 API = 'https://api.xinabox.net'
 slug = lambda s: re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
 # what it says on the page, where the list is, and how to show the number
